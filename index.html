@@ -1,0 +1,2497 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Carolina Lefthander — Youth Baseball Analytics</title>
+    <meta
+      name="description"
+      content="Independent player evaluation and roster analytics for youth travel baseball. Blind grading, published weighting, no black box."
+    />
+    <meta property="og:title" content="Carolina Lefthander — Youth Baseball Analytics" />
+    <meta
+      property="og:description"
+      content="Independent player evaluation and roster analytics for youth travel baseball. Blind grading, published weighting, no black box."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/share.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <link rel="stylesheet" href="assets/site.css" />
+  </head>
+  <body>
+    <div id="menu" hidden>
+      <div class="fixed inset-0 z-[60] flex items-center justify-center md:justify-end">
+        <div id="menu-shade" class="absolute inset-0 bg-graphite/70 backdrop-blur-sm"></div>
+        <nav
+          aria-label="Main"
+          class="scorebook-texture relative bg-graphite w-full h-full md:h-[calc(100vh-48px)] md:w-[520px] md:mr-6 md:mt-6 md:rounded-[12px] border-[#2C363E] flex flex-col overflow-hidden animate-in fade-in slide-in-from-right duration-300 border-l border-t border-b border-r"
+        >
+          <div class="flex items-center justify-between p-6 border-b border-[#2C363E]">
+            <span class="font-mono-brand text-amber" style="font-size: 9.5px; letter-spacing: 2.4px; text-transform: uppercase">LINEUP</span
+            ><button
+              id="menu-close"
+              type="button"
+              class="flex items-center gap-2 text-slate-brand hover:text-chalk transition-colors font-mono-brand"
+              style="font-size: 10px; letter-spacing: 2px; text-transform: uppercase"
+            >
+              CLOSE ✕
+            </button>
+          </div>
+          <div class="flex-1 overflow-y-auto">
+            <a
+              href="#hero"
+              class="grid grid-cols-[60px_1fr] items-center border-b border-[#2C363E] hover:bg-[#232C33] transition-colors group"
+              ><div
+                class="h-[60px] flex items-center justify-center border-r border-[#2C363E] font-mono-brand text-slate-brand"
+                style="font-size: 11px"
+              >
+                01
+              </div>
+              <div class="pl-6 font-display text-chalk uppercase transition-colors" style="font-size: 16px">HOME</div></a
+            >
+            <a
+              href="#services"
+              class="grid grid-cols-[60px_1fr] items-center border-b border-[#2C363E] hover:bg-[#232C33] transition-colors group"
+              ><div
+                class="h-[60px] flex items-center justify-center border-r border-[#2C363E] font-mono-brand text-slate-brand"
+                style="font-size: 11px"
+              >
+                02
+              </div>
+              <div class="pl-6 font-display text-chalk uppercase transition-colors" style="font-size: 16px">SERVICES</div></a
+            >
+            <a
+              href="#bias"
+              class="grid grid-cols-[60px_1fr] items-center border-b border-[#2C363E] hover:bg-[#232C33] transition-colors group"
+              ><div
+                class="h-[60px] flex items-center justify-center border-r border-[#2C363E] font-mono-brand text-slate-brand"
+                style="font-size: 11px"
+              >
+                03
+              </div>
+              <div class="pl-6 font-display text-chalk uppercase transition-colors" style="font-size: 16px">THE PROBLEM</div></a
+            >
+            <a
+              href="#demo"
+              class="grid grid-cols-[60px_1fr] items-center border-b border-[#2C363E] hover:bg-[#232C33] transition-colors group"
+              ><div
+                class="h-[60px] flex items-center justify-center border-r border-[#2C363E] font-mono-brand text-slate-brand"
+                style="font-size: 11px"
+              >
+                04
+              </div>
+              <div class="pl-6 font-display text-chalk uppercase transition-colors" style="font-size: 16px">DEMONSTRATION</div></a
+            >
+            <a
+              href="#method"
+              class="grid grid-cols-[60px_1fr] items-center border-b border-[#2C363E] hover:bg-[#232C33] transition-colors group"
+              ><div
+                class="h-[60px] flex items-center justify-center border-r border-[#2C363E] font-mono-brand text-slate-brand"
+                style="font-size: 11px"
+              >
+                05
+              </div>
+              <div class="pl-6 font-display text-chalk uppercase transition-colors" style="font-size: 16px">METHODOLOGY</div></a
+            >
+            <a
+              href="#margin"
+              class="grid grid-cols-[60px_1fr] items-center border-b border-[#2C363E] hover:bg-[#232C33] transition-colors group"
+              ><div
+                class="h-[60px] flex items-center justify-center border-r border-[#2C363E] font-mono-brand text-slate-brand"
+                style="font-size: 11px"
+              >
+                06
+              </div>
+              <div class="pl-6 font-display text-chalk uppercase transition-colors" style="font-size: 16px">THE MARGIN</div></a
+            >
+            <a
+              href="#deliverables"
+              class="grid grid-cols-[60px_1fr] items-center border-b border-[#2C363E] hover:bg-[#232C33] transition-colors group"
+              ><div
+                class="h-[60px] flex items-center justify-center border-r border-[#2C363E] font-mono-brand text-slate-brand"
+                style="font-size: 11px"
+              >
+                07
+              </div>
+              <div class="pl-6 font-display text-chalk uppercase transition-colors" style="font-size: 16px">DELIVERABLES</div></a
+            >
+            <a
+              href="#confidence"
+              class="grid grid-cols-[60px_1fr] items-center border-b border-[#2C363E] hover:bg-[#232C33] transition-colors group"
+              ><div
+                class="h-[60px] flex items-center justify-center border-r border-[#2C363E] font-mono-brand text-slate-brand"
+                style="font-size: 11px"
+              >
+                08
+              </div>
+              <div class="pl-6 font-display text-chalk uppercase transition-colors" style="font-size: 16px">CONFIDENCE</div></a
+            >
+            <a
+              href="#contact"
+              class="grid grid-cols-[60px_1fr] items-center border-b border-[#2C363E] hover:bg-[#232C33] transition-colors group"
+              ><div
+                class="h-[60px] flex items-center justify-center border-r border-[#2C363E] font-mono-brand text-slate-brand"
+                style="font-size: 11px"
+              >
+                09
+              </div>
+              <div class="pl-6 font-display text-chalk uppercase transition-colors" style="font-size: 16px">START</div></a
+            >
+          </div>
+          <div class="p-6">
+            <a
+              href="#contact"
+              class="cl-btn-primary w-full flex items-center justify-center bg-amber text-graphite rounded-[8px] font-mono-brand font-semibold"
+              style="font-size: 11px; letter-spacing: 1.4px; padding: 16px; text-transform: uppercase"
+              >Request an Audit</a
+            >
+          </div>
+        </nav>
+      </div>
+    </div>
+    <div
+      id="scroll-hint"
+      aria-hidden="true"
+      class="font-mono-brand"
+      style="
+        position: fixed;
+        left: 50%;
+        bottom: calc(24px + env(safe-area-inset-bottom));
+        transform: translateX(-50%);
+        z-index: 40;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        pointer-events: none;
+        opacity: 0;
+        transition: opacity 400ms;
+        font-size: 9px;
+        letter-spacing: 0.2em;
+        color: #e8eaed;
+      "
+    >
+      <span style="font-size: 10px; color: #e0a32f"></span><span>KEEP SCROLLING</span>
+      <div style="width: 88px; height: 2px; background: rgba(232, 234, 237, 0.15)">
+        <i style="display: block; height: 100%; background: #e0a32f"></i>
+      </div>
+    </div>
+    <div class="bg-chalk">
+      <header
+        id="site-header"
+        class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-graphite border-b border-transparent px-6 md:px-10 h-[80px]"
+      >
+        <div class="mx-auto h-full flex items-center justify-between cl-header-inner max-w-[1440px]">
+          <a href="#hero" class="block shrink-0" style="max-width: 60%"
+            ><img src="assets/logo.png" alt="Carolina Lefthander" class="transition-all duration-300" style="height: 30px; width: auto"
+          /></a>
+          <div class="flex items-center gap-4">
+            <a
+              href="#contact"
+              class="cl-btn-primary hidden sm:flex items-center justify-center bg-amber text-graphite rounded-[8px] font-mono-brand font-semibold"
+              style="font-size: 10.5px; letter-spacing: 1.3px; padding: 10px 16px; text-transform: uppercase"
+              >Request an Audit</a
+            ><button
+              id="menu-open"
+              type="button"
+              class="flex items-center justify-center text-chalk w-11 h-11 hover:text-white transition-colors focus-ring outline-offset-[3px] rounded"
+              aria-label="Open menu"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="22"
+                height="22"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-menu"
+              >
+                <line x1="4" x2="20" y1="12" y2="12"></line>
+                <line x1="4" x2="20" y1="6" y2="6"></line>
+                <line x1="4" x2="20" y1="18" y2="18"></line>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </header>
+      <main>
+        <section
+          id="hero"
+          class="bg-graphite relative"
+          style="
+            padding-top: 96px;
+            padding-bottom: 96px;
+            background-image: repeating-linear-gradient(
+              transparent,
+              transparent 27px,
+              rgba(124, 139, 150, 0.1) 27px,
+              rgba(124, 139, 150, 0.1) 28px
+            );
+          "
+        >
+          <div class="mx-auto px-6 md:px-10 max-w-[1440px]">
+            <div class="flex flex-col gap-6">
+              <div
+                class="font-mono-brand text-amber"
+                style="
+                  font-size: 10px;
+                  letter-spacing: 2.6px;
+                  text-transform: uppercase;
+                  opacity: 1;
+                  transform: none;
+                  transition:
+                    opacity 600ms cubic-bezier(0.22, 1, 0.36, 1),
+                    transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+                "
+              >
+                Independent Baseball Analytics
+              </div>
+              <h1
+                class="font-display text-chalk uppercase leading-[0.86] tracking-[-0.02em]"
+                style="font-size: clamp(64px, 10vw, 120px); max-width: 1200px"
+              >
+                <span class="block overflow-hidden"
+                  ><span
+                    class="block"
+                    style="
+                      opacity: 1;
+                      transform: none;
+                      transition:
+                        opacity 700ms cubic-bezier(0.22, 1, 0.36, 1),
+                        transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+                    "
+                    >THE NUMBERS</span
+                  ></span
+                ><span class="block overflow-hidden"
+                  ><span
+                    class="block"
+                    style="
+                      opacity: 1;
+                      transform: none;
+                      transition:
+                        opacity 700ms cubic-bezier(0.22, 1, 0.36, 1) 60ms,
+                        transform 700ms cubic-bezier(0.22, 1, 0.36, 1) 60ms;
+                    "
+                    >DON'T PLAY</span
+                  ></span
+                ><span class="block overflow-hidden"
+                  ><span
+                    class="block"
+                    style="
+                      opacity: 1;
+                      transform: none;
+                      transition:
+                        opacity 700ms cubic-bezier(0.22, 1, 0.36, 1) 120ms,
+                        transform 700ms cubic-bezier(0.22, 1, 0.36, 1) 120ms;
+                    "
+                    >FAVORITES</span
+                  ></span
+                >
+              </h1>
+              <div
+                class="font-body text-slate-brand"
+                style="
+                  font-size: 16px;
+                  opacity: 1;
+                  transform: none;
+                  transition:
+                    opacity 700ms cubic-bezier(0.22, 1, 0.36, 1) 250ms,
+                    transform 700ms cubic-bezier(0.22, 1, 0.36, 1) 250ms;
+                "
+              >
+                A written record that exists before the decision does.
+              </div>
+              <div
+                class="flex flex-wrap gap-4 mt-4"
+                style="
+                  opacity: 1;
+                  transform: none;
+                  transition:
+                    opacity 700ms cubic-bezier(0.22, 1, 0.36, 1) 350ms,
+                    transform 700ms cubic-bezier(0.22, 1, 0.36, 1) 350ms;
+                "
+              >
+                <a
+                  href="#contact"
+                  class="cl-btn-primary bg-amber text-graphite rounded-[12px] font-mono-brand font-semibold text-[11px] tracking-[1.4px] uppercase px-7 py-[14px] hover:bg-[#C98E22] transition-colors"
+                  >Request an Audit</a
+                ><a
+                  href="#deliverables"
+                  class="cl-btn-secondary border border-slate-brand text-slate-brand rounded-[12px] font-mono-brand font-semibold text-[11px] tracking-[1.4px] uppercase px-7 py-[14px] hover:border-chalk hover:text-chalk transition-colors"
+                  >Read a sample</a
+                >
+              </div>
+            </div>
+            <div class="mt-8 md:mt-[32px] max-w-[720px]">
+              <div id="ladder" class="h-[400vh] relative">
+                <div class="sticky top-[120px] bg-[#232C33] border border-[#2C363E] rounded-[12px] overflow-hidden shadow-2xl">
+                  <div class="flex items-center justify-between px-4 py-3 border-b border-[#2C363E]">
+                    <span
+                      class="font-mono-brand transition-colors duration-300"
+                      style="font-size: 10px; letter-spacing: 2.4px; text-transform: uppercase; color: rgb(224, 163, 47)"
+                      >THE ORDER THAT CAME BACK</span
+                    >
+                    <div class="flex items-center gap-4">
+                      <span
+                        class="font-mono-brand text-slate-brand"
+                        style="font-size: 10px; letter-spacing: 2.4px; text-transform: uppercase"
+                        >OIR</span
+                      >
+                      <div class="w-32 h-1 bg-[#2C363E] rounded-full overflow-hidden">
+                        <div class="h-full bg-amber transition-all duration-300 ease-out" style="width: 100%"></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="relative h-[320px] p-2">
+                    <div
+                      class="absolute left-2 right-2 h-[39px] flex items-center px-4 transition-colors duration-300 rounded"
+                      style="transform: translateY(78px); will-change: transform"
+                    >
+                      <span class="w-8 font-mono-brand text-slate-brand text-[13px]">3</span>
+                      <div class="relative flex-1">
+                        <span class="font-mono-brand text-chalk text-[13px]">M. Braswell</span>
+                        <div class="absolute inset-y-0 left-0 bg-graphite z-10" style="width: 0%"></div>
+                      </div>
+                      <span class="w-16 text-right font-mono-brand text-[13px] text-slate-brand">71.2</span>
+                      <div class="w-12 text-right flex justify-end">
+                        <span class="font-mono-brand text-[10px] flex items-center gap-1 animate-in fade-in duration-500 text-red-brand"
+                          >▼ 2</span
+                        >
+                      </div>
+                    </div>
+                    <div
+                      class="absolute left-2 right-2 h-[39px] flex items-center px-4 transition-colors duration-300 rounded"
+                      style="transform: translateY(156px); will-change: transform"
+                    >
+                      <span class="w-8 font-mono-brand text-slate-brand text-[13px]">5</span>
+                      <div class="relative flex-1">
+                        <span class="font-mono-brand text-chalk text-[13px]">C. Alvarez</span>
+                        <div class="absolute inset-y-0 left-0 bg-graphite z-10" style="width: 0%"></div>
+                      </div>
+                      <span class="w-16 text-right font-mono-brand text-[13px] text-slate-brand">58.4</span>
+                      <div class="w-12 text-right flex justify-end">
+                        <span class="font-mono-brand text-[10px] flex items-center gap-1 animate-in fade-in duration-500 text-red-brand"
+                          >▼ 3</span
+                        >
+                      </div>
+                    </div>
+                    <div
+                      class="absolute left-2 right-2 h-[39px] flex items-center px-4 transition-colors duration-300 rounded"
+                      style="transform: translateY(234px); will-change: transform"
+                    >
+                      <span class="w-8 font-mono-brand text-slate-brand text-[13px]">7</span>
+                      <div class="relative flex-1">
+                        <span class="font-mono-brand text-chalk text-[13px]">D. Kirkland</span>
+                        <div class="absolute inset-y-0 left-0 bg-graphite z-10" style="width: 0%"></div>
+                      </div>
+                      <span class="w-16 text-right font-mono-brand text-[13px] text-slate-brand">44.1</span>
+                      <div class="w-12 text-right flex justify-end">
+                        <span class="font-mono-brand text-[10px] flex items-center gap-1 animate-in fade-in duration-500 text-red-brand"
+                          >▼ 4</span
+                        >
+                      </div>
+                    </div>
+                    <div
+                      class="absolute left-2 right-2 h-[39px] flex items-center px-4 transition-colors duration-300 rounded"
+                      style="transform: translateY(117px); will-change: transform"
+                    >
+                      <span class="w-8 font-mono-brand text-slate-brand text-[13px]">4</span>
+                      <div class="relative flex-1">
+                        <span class="font-mono-brand text-chalk text-[13px]">R. Boone</span>
+                        <div class="absolute inset-y-0 left-0 bg-graphite z-10" style="width: 0%"></div>
+                      </div>
+                      <span class="w-16 text-right font-mono-brand text-[13px] text-slate-brand">66.9</span>
+                      <div class="w-12 text-right flex justify-end"></div>
+                    </div>
+                    <div
+                      class="absolute left-2 right-2 h-[39px] flex items-center px-4 transition-colors duration-300 rounded bg-amber/5 border-l-2 border-amber"
+                      style="transform: translateY(0px); will-change: transform"
+                    >
+                      <span class="w-8 font-mono-brand text-slate-brand text-[13px]">1</span>
+                      <div class="relative flex-1">
+                        <span class="font-mono-brand text-chalk text-[13px]">J. Whitfield</span>
+                        <div class="absolute inset-y-0 left-0 bg-graphite z-10" style="width: 0%"></div>
+                      </div>
+                      <span class="w-16 text-right font-mono-brand text-[13px] text-amber">82.8</span>
+                      <div class="w-12 text-right flex justify-end">
+                        <span class="font-mono-brand text-[10px] flex items-center gap-1 animate-in fade-in duration-500 text-amber"
+                          >▲ 4</span
+                        >
+                      </div>
+                    </div>
+                    <div
+                      class="absolute left-2 right-2 h-[39px] flex items-center px-4 transition-colors duration-300 rounded"
+                      style="transform: translateY(195px); will-change: transform"
+                    >
+                      <span class="w-8 font-mono-brand text-slate-brand text-[13px]">6</span>
+                      <div class="relative flex-1">
+                        <span class="font-mono-brand text-chalk text-[13px]">T. Sedgwick</span>
+                        <div class="absolute inset-y-0 left-0 bg-graphite z-10" style="width: 0%"></div>
+                      </div>
+                      <span class="w-16 text-right font-mono-brand text-[13px] text-slate-brand">51.3</span>
+                      <div class="w-12 text-right flex justify-end"></div>
+                    </div>
+                    <div
+                      class="absolute left-2 right-2 h-[39px] flex items-center px-4 transition-colors duration-300 rounded"
+                      style="transform: translateY(39px); will-change: transform"
+                    >
+                      <span class="w-8 font-mono-brand text-slate-brand text-[13px]">2</span>
+                      <div class="relative flex-1">
+                        <span class="font-mono-brand text-chalk text-[13px]">A. Coulter</span>
+                        <div class="absolute inset-y-0 left-0 bg-graphite z-10" style="width: 0%"></div>
+                      </div>
+                      <span class="w-16 text-right font-mono-brand text-[13px] text-slate-brand">74.5</span>
+                      <div class="w-12 text-right flex justify-end">
+                        <span class="font-mono-brand text-[10px] flex items-center gap-1 animate-in fade-in duration-500 text-amber"
+                          >▲ 5</span
+                        >
+                      </div>
+                    </div>
+                    <div
+                      class="absolute left-2 right-2 h-[39px] flex items-center px-4 transition-colors duration-300 rounded"
+                      style="transform: translateY(273px); will-change: transform"
+                    >
+                      <span class="w-8 font-mono-brand text-slate-brand text-[13px]">8</span>
+                      <div class="relative flex-1">
+                        <span class="font-mono-brand text-chalk text-[13px]">P. Nash</span>
+                        <div class="absolute inset-y-0 left-0 bg-graphite z-10" style="width: 0%"></div>
+                      </div>
+                      <span class="w-16 text-right font-mono-brand text-[13px] text-slate-brand">39.7</span>
+                      <div class="w-12 text-right flex justify-end"></div>
+                    </div>
+                  </div>
+                  <div class="px-4 py-3 border-t border-[#2C363E] flex flex-col items-start gap-[10px]">
+                    <span class="font-mono-brand text-slate-brand uppercase" style="font-size: 10px; letter-spacing: 2.4px"
+                      >Four players moved three spots or more</span
+                    ><span class="font-mono-brand text-slate-brand uppercase" style="font-size: 9px; letter-spacing: 0.14em"
+                      >Illustrative sequence. Names and ratings are fictional.</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="mt-16 border-t border-[#2C363E]">
+            <div
+              class="mx-auto px-6 md:px-10 max-w-[1440px] grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-[#2C363E]"
+            >
+              <div class="py-8 md:pr-10">
+                <div class="font-mono-brand text-amber text-4xl mb-2">4.1</div>
+                <div class="font-mono-brand text-chalk text-[9.5px] tracking-[1.6px] uppercase">Runs gained per season</div>
+              </div>
+              <div class="py-8 md:px-10">
+                <div class="font-mono-brand text-chalk text-4xl mb-2">45/35/20</div>
+                <div class="font-mono-brand text-chalk text-[9.5px] tracking-[1.6px] uppercase">TPR Weights</div>
+              </div>
+              <div class="py-8 md:pl-10">
+                <div class="font-mono-brand text-chalk text-4xl mb-2">≥25</div>
+                <div class="font-mono-brand text-chalk text-[9.5px] tracking-[1.6px] uppercase">At-bats to qualify</div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="services" class="bg-chalk" style="padding-top: 160px; padding-bottom: 160px">
+          <div class="mx-auto px-6 md:px-10 max-w-[1440px]">
+            <div class="flex flex-col gap-1 mb-4">
+              <div
+                class="font-mono-brand"
+                style="font-size: 10px; letter-spacing: 2.6px; text-transform: uppercase; color: rgb(31, 67, 112); font-weight: 600"
+              >
+                02 — Services
+              </div>
+              <div style="width: 24px; height: 1px; background-color: rgb(31, 67, 112)"></div>
+            </div>
+            <h2 class="font-display text-graphite mb-16" style="font-size: 44px; line-height: 0.86">WHAT WE PUT IN WRITING</h2>
+            <div class="flex flex-col">
+              <div class="border-t border-[#D6DCE0] py-12 flex flex-col md:grid md:grid-cols-[1fr_2fr] gap-8 last:border-b">
+                <h3
+                  class="font-display text-graphite uppercase"
+                  style="
+                    font-size: 24px;
+                    line-height: 1;
+                    opacity: 1;
+                    transform: none;
+                    transition:
+                      opacity 600ms cubic-bezier(0.22, 1, 0.36, 1),
+                      transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+                  "
+                >
+                  Player profiles that identify what to fix
+                </h3>
+                <p
+                  class="font-body text-graphite"
+                  style="
+                    font-size: 16px;
+                    max-width: 68ch;
+                    opacity: 1;
+                    transform: none;
+                    transition:
+                      opacity 600ms cubic-bezier(0.22, 1, 0.36, 1) 100ms,
+                      transform 600ms cubic-bezier(0.22, 1, 0.36, 1) 100ms;
+                  "
+                >
+                  Multi-dimensional evaluation across hitting, pitching, and fielding, with the sample size behind every number stated. You
+                  get a ranked list of what to work on next, not a grade.
+                </p>
+              </div>
+              <div class="border-t border-[#D6DCE0] py-12 flex flex-col md:grid md:grid-cols-[1fr_2fr] gap-8 last:border-b">
+                <h3
+                  class="font-display text-graphite uppercase"
+                  style="
+                    font-size: 24px;
+                    line-height: 1;
+                    opacity: 1;
+                    transform: none;
+                    transition:
+                      opacity 600ms cubic-bezier(0.22, 1, 0.36, 1) 80ms,
+                      transform 600ms cubic-bezier(0.22, 1, 0.36, 1) 80ms;
+                  "
+                >
+                  Coaching intelligence
+                </h3>
+                <p
+                  class="font-body text-graphite"
+                  style="
+                    font-size: 16px;
+                    max-width: 68ch;
+                    opacity: 1;
+                    transform: none;
+                    transition:
+                      opacity 600ms cubic-bezier(0.22, 1, 0.36, 1) 180ms,
+                      transform 600ms cubic-bezier(0.22, 1, 0.36, 1) 180ms;
+                  "
+                >
+                  Data-driven batting orders, pitching rotations built around arm health, and end-of-season evaluations written so a coach
+                  can hand them to a parent.
+                </p>
+              </div>
+              <div class="border-t border-[#D6DCE0] py-12 flex flex-col md:grid md:grid-cols-[1fr_2fr] gap-8 last:border-b">
+                <h3
+                  class="font-display text-graphite uppercase"
+                  style="
+                    font-size: 24px;
+                    line-height: 1;
+                    opacity: 1;
+                    transform: none;
+                    transition:
+                      opacity 600ms cubic-bezier(0.22, 1, 0.36, 1) 160ms,
+                      transform 600ms cubic-bezier(0.22, 1, 0.36, 1) 160ms;
+                  "
+                >
+                  Team selection and tryout audits
+                </h3>
+                <p
+                  class="font-body text-graphite"
+                  style="
+                    font-size: 16px;
+                    max-width: 68ch;
+                    opacity: 1;
+                    transform: none;
+                    transition:
+                      opacity 600ms cubic-bezier(0.22, 1, 0.36, 1) 260ms,
+                      transform 600ms cubic-bezier(0.22, 1, 0.36, 1) 260ms;
+                  "
+                >
+                  Mathematical ranking indices applied to tryout data with names stripped off until the grading is done.
+                </p>
+              </div>
+              <div class="border-t border-[#D6DCE0] py-12 flex flex-col md:grid md:grid-cols-[1fr_2fr] gap-8 last:border-b">
+                <h3
+                  class="font-display text-graphite uppercase"
+                  style="
+                    font-size: 24px;
+                    line-height: 1;
+                    opacity: 1;
+                    transform: none;
+                    transition:
+                      opacity 600ms cubic-bezier(0.22, 1, 0.36, 1) 240ms,
+                      transform 600ms cubic-bezier(0.22, 1, 0.36, 1) 240ms;
+                  "
+                >
+                  Custom work
+                </h3>
+                <p
+                  class="font-body text-graphite"
+                  style="
+                    font-size: 16px;
+                    max-width: 68ch;
+                    opacity: 1;
+                    transform: none;
+                    transition:
+                      opacity 600ms cubic-bezier(0.22, 1, 0.36, 1) 340ms,
+                      transform 600ms cubic-bezier(0.22, 1, 0.36, 1) 340ms;
+                  "
+                >
+                  If the question is specific to your program, we will tell you whether the data can answer it before you pay for the
+                  answer.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section
+          id="bias"
+          class="bg-graphite"
+          style="
+            padding-top: 160px;
+            padding-bottom: 160px;
+            background-image: repeating-linear-gradient(
+              transparent,
+              transparent 27px,
+              rgba(124, 139, 150, 0.1) 27px,
+              rgba(124, 139, 150, 0.1) 28px
+            );
+          "
+        >
+          <div class="mx-auto px-6 md:px-10 max-w-[1440px]">
+            <div class="flex flex-col gap-1 mb-4">
+              <div
+                class="font-mono-brand"
+                style="font-size: 10px; letter-spacing: 2.6px; text-transform: uppercase; color: rgb(224, 163, 47); font-weight: 600"
+              >
+                03 — The Problem
+              </div>
+              <div style="width: 24px; height: 1px; background-color: rgb(224, 163, 47)"></div>
+            </div>
+            <h2 class="font-display text-chalk mb-16" style="font-size: 44px; line-height: 0.86">
+              FOUR PLACES A DECISION GETS MADE FOR YOU
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-[#2C363E] border border-[#2C363E] rounded-[12px] overflow-hidden">
+              <div
+                class="bg-[#232C33] p-8 md:p-10 flex flex-col gap-6 hover:bg-[#2A343D] transition-colors duration-300"
+                style="
+                  opacity: 1;
+                  transform: none;
+                  transition:
+                    opacity 600ms cubic-bezier(0.22, 1, 0.36, 1),
+                    transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+                "
+              >
+                <div class="font-mono-brand text-amber" style="font-size: 10px; letter-spacing: 2.4px; text-transform: uppercase">
+                  BIAS VECTOR 1
+                </div>
+                <h3 class="font-display text-chalk uppercase leading-[0.95]" style="font-size: 24px">
+                  AT THE TRYOUT THE NAME ARRIVES BEFORE THE SWING
+                </h3>
+                <p class="font-body text-slate-brand" style="font-size: 16px; line-height: 1.6">
+                  Evaluators see the last name, the org on the shirt, and last year's team before a player takes a rep. Even the order
+                  players go in moves the scores. Blind evaluation strips the identifiers off the sheet until the grading is done.
+                </p>
+              </div>
+              <div
+                class="bg-[#232C33] p-8 md:p-10 flex flex-col gap-6 hover:bg-[#2A343D] transition-colors duration-300"
+                style="
+                  opacity: 1;
+                  transform: none;
+                  transition:
+                    opacity 600ms cubic-bezier(0.22, 1, 0.36, 1) 70ms,
+                    transform 600ms cubic-bezier(0.22, 1, 0.36, 1) 70ms;
+                "
+              >
+                <div class="font-mono-brand text-amber" style="font-size: 10px; letter-spacing: 2.4px; text-transform: uppercase">
+                  BIAS VECTOR 2
+                </div>
+                <h3 class="font-display text-chalk uppercase leading-[0.95]" style="font-size: 24px">
+                  ON THE LINEUP CARD THE ORDER IS BUILT ON HABIT
+                </h3>
+                <p class="font-body text-slate-brand" style="font-size: 16px; line-height: 1.6">
+                  Fastest kid leads off. Biggest kid bats fourth. It is how it has always been done, and it quietly leaves runs on the field
+                  every week — usually by burying the player who gets on base the most.
+                </p>
+              </div>
+              <div
+                class="bg-[#232C33] p-8 md:p-10 flex flex-col gap-6 hover:bg-[#2A343D] transition-colors duration-300"
+                style="
+                  opacity: 1;
+                  transform: none;
+                  transition:
+                    opacity 600ms cubic-bezier(0.22, 1, 0.36, 1) 140ms,
+                    transform 600ms cubic-bezier(0.22, 1, 0.36, 1) 140ms;
+                "
+              >
+                <div class="font-mono-brand text-amber" style="font-size: 10px; letter-spacing: 2.4px; text-transform: uppercase">
+                  BIAS VECTOR 3
+                </div>
+                <h3 class="font-display text-chalk uppercase leading-[0.95]" style="font-size: 24px">
+                  IN THE RECRUITING PITCH A HIGHLIGHT REEL SHOWS TWELVE SECONDS
+                </h3>
+                <p class="font-body text-slate-brand" style="font-size: 16px; line-height: 1.6">
+                  A reel shows a player at his best. It cannot show a hundred at-bats, a walk rate, or who he faced. College staffs know
+                  this, which is why the profiles that travel well are the ones with a full season behind them.
+                </p>
+              </div>
+              <div
+                class="bg-[#232C33] p-8 md:p-10 flex flex-col gap-6 hover:bg-[#2A343D] transition-colors duration-300"
+                style="
+                  opacity: 1;
+                  transform: none;
+                  transition:
+                    opacity 600ms cubic-bezier(0.22, 1, 0.36, 1) 210ms,
+                    transform 600ms cubic-bezier(0.22, 1, 0.36, 1) 210ms;
+                "
+              >
+                <div class="font-mono-brand text-amber" style="font-size: 10px; letter-spacing: 2.4px; text-transform: uppercase">
+                  BIAS VECTOR 4
+                </div>
+                <h3 class="font-display text-chalk uppercase leading-[0.95]" style="font-size: 24px">
+                  AFTER THE ROSTER POSTS EVERYONE HAS A THEORY BY MONDAY
+                </h3>
+                <p class="font-body text-slate-brand" style="font-size: 16px; line-height: 1.6">
+                  A cut gets explained in the parking lot, not in writing, and the explanation shifts depending on who is asking. An audit
+                  reruns the decision against the numbers that existed at the time. Sometimes it confirms the coach — that result is worth
+                  having too.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="bg-chalk" id="demo" style="padding-top: 96px; padding-bottom: 96px">
+          <div class="mx-auto px-6 md:px-10">
+            <div class="flex flex-col gap-1 mb-4">
+              <div
+                class="font-mono-brand"
+                style="font-size: 10px; letter-spacing: 2.6px; text-transform: uppercase; color: rgb(31, 67, 112); font-weight: 600"
+              >
+                04 — Demonstration
+              </div>
+              <div style="width: 24px; height: 1px; background-color: rgb(31, 67, 112)"></div>
+            </div>
+            <h2 class="font-display text-graphite" style="font-size: 44px; line-height: 0.86">The same nine players, two orders</h2>
+            <p class="font-body text-graphite mt-6" style="font-size: 16px; max-width: 68ch">
+              Below is a real batting order built the way most orders get built, and the same nine players sequenced by a model. Toggle
+              between them.
+            </p>
+            <div class="mt-10">
+              <div
+                class="relative inline-flex rounded-[12px] p-1"
+                role="tablist"
+                aria-label="Lineup order"
+                style="border: 1px solid rgb(214, 220, 224); background: rgb(242, 244, 245)"
+              >
+                <span
+                  aria-hidden="true"
+                  style="
+                    position: absolute;
+                    top: 4px;
+                    left: 4px;
+                    width: calc(50% - 4px);
+                    height: calc(100% - 8px);
+                    background: rgb(26, 34, 40);
+                    border-radius: 10px;
+                    transform: translateX(0px);
+                    transition: none;
+                  "
+                ></span
+                ><button
+                  data-mode="feel"
+                  role="tab"
+                  aria-selected="true"
+                  class="focus-ring relative rounded-[10px] font-mono-brand"
+                  style="
+                    font-size: 11px;
+                    letter-spacing: 1.4px;
+                    text-transform: uppercase;
+                    font-weight: 600;
+                    padding: 10px 22px;
+                    cursor: pointer;
+                    background: none;
+                    color: rgb(242, 244, 245);
+                    transition: color 300ms cubic-bezier(0.65, 0, 0.35, 1);
+                  "
+                >
+                  feel</button
+                ><button
+                  data-mode="data"
+                  role="tab"
+                  aria-selected="false"
+                  class="focus-ring relative rounded-[10px] font-mono-brand"
+                  style="
+                    font-size: 11px;
+                    letter-spacing: 1.4px;
+                    text-transform: uppercase;
+                    font-weight: 600;
+                    padding: 10px 22px;
+                    cursor: pointer;
+                    background: none;
+                    color: rgb(124, 139, 150);
+                    transition: color 300ms cubic-bezier(0.65, 0, 0.35, 1);
+                  "
+                >
+                  data
+                </button>
+              </div>
+              <div
+                id="lineup-demo"
+                class="bg-white-brand mt-6 rounded-[12px] md:mx-auto"
+                style="border: 1px solid rgb(214, 220, 224); max-width: 640px; padding: 20px"
+              >
+                <div
+                  class="flex items-center"
+                  style="height: 36px; border-bottom: 1px solid rgb(214, 220, 224); border-left: 2px solid transparent; padding-left: 8px"
+                >
+                  <span
+                    class="font-mono-brand text-slate-brand"
+                    style="font-size: 9.5px; letter-spacing: 1.5px; text-transform: uppercase; width: 40px; flex-shrink: 0"
+                    >SLOT</span
+                  ><span
+                    class="font-mono-brand text-slate-brand"
+                    style="font-size: 9.5px; letter-spacing: 1.5px; text-transform: uppercase; flex: 1 1 0%"
+                    >PLAYER</span
+                  ><span
+                    class="font-mono-brand text-slate-brand"
+                    style="font-size: 9.5px; letter-spacing: 1.5px; text-transform: uppercase; text-align: right"
+                    >OBP</span
+                  ><span
+                    class="font-mono-brand text-slate-brand"
+                    style="
+                      font-size: 9.5px;
+                      letter-spacing: 1.4px;
+                      text-transform: uppercase;
+                      text-align: right;
+                      width: 46px;
+                      flex-shrink: 0;
+                    "
+                    >SLG</span
+                  ><span style="width: 34px; flex-shrink: 0"></span>
+                </div>
+                <div id="lineup-rows" class="relative" style="height: 396px">
+                  <div
+                    class="cl-row-hover absolute left-0 right-0"
+                    style="top: 0px; height: 44px; transform: translateY(88px); transition: none; will-change: auto"
+                  >
+                    <span
+                      aria-hidden="true"
+                      style="
+                        position: absolute;
+                        left: 0px;
+                        top: 2px;
+                        bottom: 2px;
+                        width: 87.7778%;
+                        background: rgba(178, 58, 47, 0.2);
+                        border-radius: 4px;
+                        transition: none;
+                      "
+                    ></span>
+                    <div
+                      class="relative flex items-center"
+                      style="height: 100%; padding-left: 8px; border-left: 2px solid rgb(178, 58, 47); background: rgba(178, 58, 47, 0.06)"
+                    >
+                      <span
+                        class="font-mono-brand text-slate-brand"
+                        style="font-size: 14px; width: 40px; flex-shrink: 0; font-variant-numeric: tabular-nums"
+                        >3</span
+                      ><span class="font-mono-brand text-graphite" style="font-size: 14px; flex: 1 1 0%">Player A</span
+                      ><span
+                        class="cl-row-num font-mono-brand text-graphite"
+                        style="font-size: 14px; text-align: right; font-variant-numeric: tabular-nums"
+                        >.677</span
+                      ><span
+                        class="font-mono-brand"
+                        style="
+                          font-size: 13px;
+                          width: 46px;
+                          flex-shrink: 0;
+                          text-align: right;
+                          color: rgb(93, 107, 118);
+                          font-variant-numeric: tabular-nums;
+                        "
+                        >.861</span
+                      ><span
+                        class="font-mono-brand"
+                        style="font-size: 13px; width: 34px; flex-shrink: 0; text-align: center; font-variant-numeric: tabular-nums"
+                      ></span>
+                    </div>
+                  </div>
+                  <div
+                    class="cl-row-hover absolute left-0 right-0"
+                    style="top: 0px; height: 44px; transform: translateY(0px); transition: none; will-change: auto"
+                  >
+                    <span
+                      aria-hidden="true"
+                      style="
+                        position: absolute;
+                        left: 0px;
+                        top: 2px;
+                        bottom: 2px;
+                        width: 49.2593%;
+                        background: rgba(124, 139, 150, 0.2);
+                        border-radius: 4px;
+                        transition: none;
+                      "
+                    ></span>
+                    <div
+                      class="relative flex items-center"
+                      style="height: 100%; padding-left: 8px; border-left: 2px solid transparent; background: none"
+                    >
+                      <span
+                        class="font-mono-brand text-slate-brand"
+                        style="font-size: 14px; width: 40px; flex-shrink: 0; font-variant-numeric: tabular-nums"
+                        >1</span
+                      ><span class="font-mono-brand text-graphite" style="font-size: 14px; flex: 1 1 0%">Player B</span
+                      ><span
+                        class="cl-row-num font-mono-brand text-graphite"
+                        style="font-size: 14px; text-align: right; font-variant-numeric: tabular-nums"
+                        >.573</span
+                      ><span
+                        class="font-mono-brand"
+                        style="
+                          font-size: 13px;
+                          width: 46px;
+                          flex-shrink: 0;
+                          text-align: right;
+                          color: rgb(93, 107, 118);
+                          font-variant-numeric: tabular-nums;
+                        "
+                        >.957</span
+                      ><span
+                        class="font-mono-brand"
+                        style="font-size: 13px; width: 34px; flex-shrink: 0; text-align: center; font-variant-numeric: tabular-nums"
+                      ></span>
+                    </div>
+                  </div>
+                  <div
+                    class="cl-row-hover absolute left-0 right-0"
+                    style="top: 0px; height: 44px; transform: translateY(44px); transition: none; will-change: auto"
+                  >
+                    <span
+                      aria-hidden="true"
+                      style="
+                        position: absolute;
+                        left: 0px;
+                        top: 2px;
+                        bottom: 2px;
+                        width: 65.5556%;
+                        background: rgba(124, 139, 150, 0.2);
+                        border-radius: 4px;
+                        transition: none;
+                      "
+                    ></span>
+                    <div
+                      class="relative flex items-center"
+                      style="height: 100%; padding-left: 8px; border-left: 2px solid transparent; background: none"
+                    >
+                      <span
+                        class="font-mono-brand text-slate-brand"
+                        style="font-size: 14px; width: 40px; flex-shrink: 0; font-variant-numeric: tabular-nums"
+                        >2</span
+                      ><span class="font-mono-brand text-graphite" style="font-size: 14px; flex: 1 1 0%">Player D</span
+                      ><span
+                        class="cl-row-num font-mono-brand text-graphite"
+                        style="font-size: 14px; text-align: right; font-variant-numeric: tabular-nums"
+                        >.617</span
+                      ><span
+                        class="font-mono-brand"
+                        style="
+                          font-size: 13px;
+                          width: 46px;
+                          flex-shrink: 0;
+                          text-align: right;
+                          color: rgb(93, 107, 118);
+                          font-variant-numeric: tabular-nums;
+                        "
+                        >.633</span
+                      ><span
+                        class="font-mono-brand"
+                        style="font-size: 13px; width: 34px; flex-shrink: 0; text-align: center; font-variant-numeric: tabular-nums"
+                      ></span>
+                    </div>
+                  </div>
+                  <div
+                    class="cl-row-hover absolute left-0 right-0"
+                    style="top: 0px; height: 44px; transform: translateY(176px); transition: none; will-change: auto"
+                  >
+                    <span
+                      aria-hidden="true"
+                      style="
+                        position: absolute;
+                        left: 0px;
+                        top: 2px;
+                        bottom: 2px;
+                        width: 62.963%;
+                        background: rgba(124, 139, 150, 0.2);
+                        border-radius: 4px;
+                        transition: none;
+                      "
+                    ></span>
+                    <div
+                      class="relative flex items-center"
+                      style="height: 100%; padding-left: 8px; border-left: 2px solid transparent; background: none"
+                    >
+                      <span
+                        class="font-mono-brand text-slate-brand"
+                        style="font-size: 14px; width: 40px; flex-shrink: 0; font-variant-numeric: tabular-nums"
+                        >5</span
+                      ><span class="font-mono-brand text-graphite" style="font-size: 14px; flex: 1 1 0%">Player E</span
+                      ><span
+                        class="cl-row-num font-mono-brand text-graphite"
+                        style="font-size: 14px; text-align: right; font-variant-numeric: tabular-nums"
+                        >.610</span
+                      ><span
+                        class="font-mono-brand"
+                        style="
+                          font-size: 13px;
+                          width: 46px;
+                          flex-shrink: 0;
+                          text-align: right;
+                          color: rgb(93, 107, 118);
+                          font-variant-numeric: tabular-nums;
+                        "
+                        >.683</span
+                      ><span
+                        class="font-mono-brand"
+                        style="font-size: 13px; width: 34px; flex-shrink: 0; text-align: center; font-variant-numeric: tabular-nums"
+                      ></span>
+                    </div>
+                  </div>
+                  <div
+                    class="cl-row-hover absolute left-0 right-0"
+                    style="top: 0px; height: 44px; transform: translateY(264px); transition: none; will-change: auto"
+                  >
+                    <span
+                      aria-hidden="true"
+                      style="
+                        position: absolute;
+                        left: 0px;
+                        top: 2px;
+                        bottom: 2px;
+                        width: 32.2222%;
+                        background: rgba(124, 139, 150, 0.2);
+                        border-radius: 4px;
+                        transition: none;
+                      "
+                    ></span>
+                    <div
+                      class="relative flex items-center"
+                      style="height: 100%; padding-left: 8px; border-left: 2px solid transparent; background: none"
+                    >
+                      <span
+                        class="font-mono-brand text-slate-brand"
+                        style="font-size: 14px; width: 40px; flex-shrink: 0; font-variant-numeric: tabular-nums"
+                        >7</span
+                      ><span class="font-mono-brand text-graphite" style="font-size: 14px; flex: 1 1 0%">Player F</span
+                      ><span
+                        class="cl-row-num font-mono-brand text-graphite"
+                        style="font-size: 14px; text-align: right; font-variant-numeric: tabular-nums"
+                        >.527</span
+                      ><span
+                        class="font-mono-brand"
+                        style="
+                          font-size: 13px;
+                          width: 46px;
+                          flex-shrink: 0;
+                          text-align: right;
+                          color: rgb(93, 107, 118);
+                          font-variant-numeric: tabular-nums;
+                        "
+                        >.556</span
+                      ><span
+                        class="font-mono-brand"
+                        style="font-size: 13px; width: 34px; flex-shrink: 0; text-align: center; font-variant-numeric: tabular-nums"
+                      ></span>
+                    </div>
+                  </div>
+                  <div
+                    class="cl-row-hover absolute left-0 right-0"
+                    style="top: 0px; height: 44px; transform: translateY(220px); transition: none; will-change: auto"
+                  >
+                    <span
+                      aria-hidden="true"
+                      style="
+                        position: absolute;
+                        left: 0px;
+                        top: 2px;
+                        bottom: 2px;
+                        width: 34.4444%;
+                        background: rgba(124, 139, 150, 0.2);
+                        border-radius: 4px;
+                        transition: none;
+                      "
+                    ></span>
+                    <div
+                      class="relative flex items-center"
+                      style="height: 100%; padding-left: 8px; border-left: 2px solid transparent; background: none"
+                    >
+                      <span
+                        class="font-mono-brand text-slate-brand"
+                        style="font-size: 14px; width: 40px; flex-shrink: 0; font-variant-numeric: tabular-nums"
+                        >6</span
+                      ><span class="font-mono-brand text-graphite" style="font-size: 14px; flex: 1 1 0%">Player H</span
+                      ><span
+                        class="cl-row-num font-mono-brand text-graphite"
+                        style="font-size: 14px; text-align: right; font-variant-numeric: tabular-nums"
+                        >.533</span
+                      ><span
+                        class="font-mono-brand"
+                        style="
+                          font-size: 13px;
+                          width: 46px;
+                          flex-shrink: 0;
+                          text-align: right;
+                          color: rgb(93, 107, 118);
+                          font-variant-numeric: tabular-nums;
+                        "
+                        >.592</span
+                      ><span
+                        class="font-mono-brand"
+                        style="font-size: 13px; width: 34px; flex-shrink: 0; text-align: center; font-variant-numeric: tabular-nums"
+                      ></span>
+                    </div>
+                  </div>
+                  <div
+                    class="cl-row-hover absolute left-0 right-0"
+                    style="top: 0px; height: 44px; transform: translateY(132px); transition: none; will-change: auto"
+                  >
+                    <span
+                      aria-hidden="true"
+                      style="
+                        position: absolute;
+                        left: 0px;
+                        top: 2px;
+                        bottom: 2px;
+                        width: 28.5185%;
+                        background: rgba(178, 58, 47, 0.2);
+                        border-radius: 4px;
+                        transition: none;
+                      "
+                    ></span>
+                    <div
+                      class="relative flex items-center"
+                      style="height: 100%; padding-left: 8px; border-left: 2px solid rgb(178, 58, 47); background: rgba(178, 58, 47, 0.06)"
+                    >
+                      <span
+                        class="font-mono-brand text-slate-brand"
+                        style="font-size: 14px; width: 40px; flex-shrink: 0; font-variant-numeric: tabular-nums"
+                        >4</span
+                      ><span class="font-mono-brand text-graphite" style="font-size: 14px; flex: 1 1 0%">Player J</span
+                      ><span
+                        class="cl-row-num font-mono-brand text-graphite"
+                        style="font-size: 14px; text-align: right; font-variant-numeric: tabular-nums"
+                        >.517</span
+                      ><span
+                        class="font-mono-brand"
+                        style="
+                          font-size: 13px;
+                          width: 46px;
+                          flex-shrink: 0;
+                          text-align: right;
+                          color: rgb(93, 107, 118);
+                          font-variant-numeric: tabular-nums;
+                        "
+                        >.520</span
+                      ><span
+                        class="font-mono-brand"
+                        style="font-size: 13px; width: 34px; flex-shrink: 0; text-align: center; font-variant-numeric: tabular-nums"
+                      ></span>
+                    </div>
+                  </div>
+                  <div
+                    class="cl-row-hover absolute left-0 right-0"
+                    style="top: 0px; height: 44px; transform: translateY(308px); transition: none; will-change: auto"
+                  >
+                    <span
+                      aria-hidden="true"
+                      style="
+                        position: absolute;
+                        left: 0px;
+                        top: 2px;
+                        bottom: 2px;
+                        width: 12.5926%;
+                        background: rgba(124, 139, 150, 0.2);
+                        border-radius: 4px;
+                        transition: none;
+                      "
+                    ></span>
+                    <div
+                      class="relative flex items-center"
+                      style="height: 100%; padding-left: 8px; border-left: 2px solid transparent; background: none"
+                    >
+                      <span
+                        class="font-mono-brand text-slate-brand"
+                        style="font-size: 14px; width: 40px; flex-shrink: 0; font-variant-numeric: tabular-nums"
+                        >8</span
+                      ><span class="font-mono-brand text-graphite" style="font-size: 14px; flex: 1 1 0%">Player K</span
+                      ><span
+                        class="cl-row-num font-mono-brand text-graphite"
+                        style="font-size: 14px; text-align: right; font-variant-numeric: tabular-nums"
+                        >.474</span
+                      ><span
+                        class="font-mono-brand"
+                        style="
+                          font-size: 13px;
+                          width: 46px;
+                          flex-shrink: 0;
+                          text-align: right;
+                          color: rgb(93, 107, 118);
+                          font-variant-numeric: tabular-nums;
+                        "
+                        >.410</span
+                      ><span
+                        class="font-mono-brand"
+                        style="font-size: 13px; width: 34px; flex-shrink: 0; text-align: center; font-variant-numeric: tabular-nums"
+                      ></span>
+                    </div>
+                  </div>
+                  <div
+                    class="cl-row-hover absolute left-0 right-0"
+                    style="top: 0px; height: 44px; transform: translateY(352px); transition: none; will-change: auto"
+                  >
+                    <span
+                      aria-hidden="true"
+                      style="
+                        position: absolute;
+                        left: 0px;
+                        top: 2px;
+                        bottom: 2px;
+                        width: 14.8148%;
+                        background: rgba(124, 139, 150, 0.2);
+                        border-radius: 4px;
+                        transition: none;
+                      "
+                    ></span>
+                    <div
+                      class="relative flex items-center"
+                      style="height: 100%; padding-left: 8px; border-left: 2px solid transparent; background: none"
+                    >
+                      <span
+                        class="font-mono-brand text-slate-brand"
+                        style="font-size: 14px; width: 40px; flex-shrink: 0; font-variant-numeric: tabular-nums"
+                        >9</span
+                      ><span class="font-mono-brand text-graphite" style="font-size: 14px; flex: 1 1 0%">Player L</span
+                      ><span
+                        class="cl-row-num font-mono-brand text-graphite"
+                        style="font-size: 14px; text-align: right; font-variant-numeric: tabular-nums"
+                        >.480</span
+                      ><span
+                        class="font-mono-brand"
+                        style="
+                          font-size: 13px;
+                          width: 46px;
+                          flex-shrink: 0;
+                          text-align: right;
+                          color: rgb(93, 107, 118);
+                          font-variant-numeric: tabular-nums;
+                        "
+                        >.309</span
+                      ><span
+                        class="font-mono-brand"
+                        style="font-size: 13px; width: 34px; flex-shrink: 0; text-align: center; font-variant-numeric: tabular-nums"
+                      ></span>
+                    </div>
+                  </div>
+                </div>
+                <p
+                  class="font-mono-brand mt-4 pt-4"
+                  style="
+                    font-size: 10px;
+                    letter-spacing: 1.6px;
+                    text-transform: uppercase;
+                    color: rgb(178, 58, 47);
+                    border-top: 1px solid rgb(214, 220, 224);
+                    transition: color 300ms;
+                  "
+                >
+                  2 spots set by reputation
+                </p>
+              </div>
+            </div>
+            <div class="mt-24" id="method">
+              <div class="flex flex-col gap-1 mb-4">
+                <div
+                  class="font-mono-brand"
+                  style="font-size: 10px; letter-spacing: 2.6px; text-transform: uppercase; color: rgb(31, 67, 112); font-weight: 600"
+                >
+                  05 — Methodology
+                </div>
+                <div style="width: 24px; height: 1px; background-color: rgb(31, 67, 112)"></div>
+              </div>
+              <h2 class="font-display text-graphite" style="font-size: 44px; line-height: 0.86">
+                CLEAR ARCHITECTURE, PROVEN CONTEXT, NO BLACK BOX
+              </h2>
+              <p class="font-body text-graphite mt-6" style="font-size: 16px; max-width: 68ch">
+                Rather than relying on rigid, one-size-fits-all algorithms or gut feelings, our framework blends mathematical precision with
+                the situational art of baseball. We evaluate the whole athlete across the core phase indices that drive run creation and
+                prevention.
+              </p>
+              <div class="mt-6 md:mx-auto" style="max-width: 680px">
+                <style>
+                  @media (max-width: 767px) {
+                    .tpr-footnote {
+                      font-size: 12px !important;
+                    }
+                  }
+                </style>
+                <div class="bg-white-brand rounded-[12px] overflow-x-auto" style="border: 1px solid rgb(214, 220, 224)">
+                  <table class="w-full font-mono-brand" style="font-size: 13px; border-collapse: collapse">
+                    <thead>
+                      <tr style="border-bottom: 1px solid rgb(214, 220, 224)">
+                        <th
+                          class="text-left text-navy"
+                          style="padding: 14px 16px; font-size: 10px; letter-spacing: 1.6px; text-transform: uppercase; font-weight: 600"
+                        >
+                          Index
+                        </th>
+                        <th
+                          class="text-left text-navy"
+                          style="padding: 14px 16px; font-size: 10px; letter-spacing: 1.6px; text-transform: uppercase; font-weight: 600"
+                        >
+                          Core Focus
+                        </th>
+                        <th
+                          class="text-right text-navy"
+                          style="
+                            padding: 14px 16px;
+                            font-size: 10px;
+                            letter-spacing: 1.6px;
+                            text-transform: uppercase;
+                            font-weight: 600;
+                            white-space: nowrap;
+                          "
+                        >
+                          Weight in TPR <span style="color: rgb(224, 163, 47)">*</span>
+                        </th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr
+                        class="cl-row-hover"
+                        style="
+                          border-bottom: 1px solid rgb(214, 220, 224);
+                          opacity: 1;
+                          transform: none;
+                          transition:
+                            opacity 500ms cubic-bezier(0.22, 1, 0.36, 1),
+                            transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
+                        "
+                      >
+                        <td class="text-graphite" style="padding: 14px 16px; font-weight: 500">OIR — Offensive Impact Rating</td>
+                        <td class="text-slate-brand" style="padding: 14px 16px">Hitting production, damage, and plate discipline</td>
+                        <td
+                          class="cl-row-num text-right"
+                          style="padding: 14px 16px; font-variant-numeric: tabular-nums; color: rgb(26, 34, 40); font-weight: 600"
+                        >
+                          45%
+                        </td>
+                      </tr>
+                      <tr
+                        class="cl-row-hover"
+                        style="
+                          border-bottom: 1px solid rgb(214, 220, 224);
+                          opacity: 1;
+                          transform: none;
+                          transition:
+                            opacity 500ms cubic-bezier(0.22, 1, 0.36, 1) 60ms,
+                            transform 500ms cubic-bezier(0.22, 1, 0.36, 1) 60ms;
+                        "
+                      >
+                        <td class="text-graphite" style="padding: 14px 16px; font-weight: 500">PIR — Pitching Impact Rating</td>
+                        <td class="text-slate-brand" style="padding: 14px 16px">Run suppression, command, and workload efficiency</td>
+                        <td
+                          class="cl-row-num text-right"
+                          style="padding: 14px 16px; font-variant-numeric: tabular-nums; color: rgb(26, 34, 40); font-weight: 600"
+                        >
+                          35%
+                        </td>
+                      </tr>
+                      <tr
+                        class="cl-row-hover"
+                        style="
+                          border-bottom: 1px solid rgb(214, 220, 224);
+                          opacity: 1;
+                          transform: none;
+                          transition:
+                            opacity 500ms cubic-bezier(0.22, 1, 0.36, 1) 120ms,
+                            transform 500ms cubic-bezier(0.22, 1, 0.36, 1) 120ms;
+                        "
+                      >
+                        <td class="text-graphite" style="padding: 14px 16px; font-weight: 500">DIR — Defensive Impact Rating</td>
+                        <td class="text-slate-brand" style="padding: 14px 16px">Fielding efficiency and position-adjusted reliability</td>
+                        <td
+                          class="cl-row-num text-right"
+                          style="padding: 14px 16px; font-variant-numeric: tabular-nums; color: rgb(26, 34, 40); font-weight: 600"
+                        >
+                          20%
+                        </td>
+                      </tr>
+                      <tr
+                        class="cl-row-hover"
+                        style="
+                          border-bottom-width: medium;
+                          border-bottom-style: none;
+                          border-bottom-color: currentcolor;
+                          opacity: 1;
+                          transform: none;
+                          transition:
+                            opacity 500ms cubic-bezier(0.22, 1, 0.36, 1) 180ms,
+                            transform 500ms cubic-bezier(0.22, 1, 0.36, 1) 180ms;
+                        "
+                      >
+                        <td class="text-graphite" style="padding: 14px 16px; font-weight: 500">TPR — Total Player Rating</td>
+                        <td class="text-slate-brand" style="padding: 14px 16px">Comprehensive composite of all active phases</td>
+                        <td
+                          class="cl-row-num text-right"
+                          style="padding: 14px 16px; font-variant-numeric: tabular-nums; color: rgb(124, 139, 150); font-weight: 600"
+                        >
+                          —
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p class="font-body text-slate-brand tpr-footnote" style="margin-top: 16px; font-size: 13px; line-height: 1.6">
+                  <span style="color: rgb(224, 163, 47)">*</span> Standard weighting. Emphasis may shift to fit the question being asked — a
+                  pitching-heavy roster or a defense-first evaluation can be weighted differently. Any change from 45/35/20 is stated in
+                  writing before work begins.
+                </p>
+              </div>
+              <h3 class="font-display text-graphite mt-16" style="font-size: 22px; line-height: 1.1">THE SCIENCE MEETS THE ART</h3>
+              <p class="font-body text-graphite mt-6" style="font-size: 16px; max-width: 68ch">
+                Data only tells the truth when paired with proper context. Our framework stays rigorous and proprietary, but effective
+                evaluation is an art.
+              </p>
+              <div class="mt-6" style="display: flex; flex-direction: column; gap: 20px">
+                <p class="font-body text-graphite" style="font-size: 16px; max-width: 68ch">
+                  <span style="font-weight: 700">Age and development curves.</span> A metric at 10U means something vastly different at 14U
+                  or showcase levels. We weight and interpret numbers relative to developmental baselines.
+                </p>
+                <p class="font-body text-graphite" style="font-size: 16px; max-width: 68ch">
+                  <span style="font-weight: 700">Sample size integrity.</span> We never draw definitive conclusions from noisy, limited
+                  data. Our reports state the reliability thresholds for every stat shown.
+                </p>
+                <p class="font-body text-graphite" style="font-size: 16px; max-width: 68ch">
+                  <span style="font-weight: 700">Role-specific context.</span> TPR is a complete two-way valuation. For dedicated position
+                  players who do not pitch, we do not penalize the overall profile — we weight and elevate OIR and DIR so parents and
+                  coaches see true position value without distortion.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="scorebook-texture bg-graphite relative overflow-hidden" id="margin" style="padding-top: 96px; padding-bottom: 96px">
+          <div class="mx-auto px-6 md:px-10">
+            <div class="flex flex-col gap-1 mb-4">
+              <div
+                class="font-mono-brand"
+                style="font-size: 10px; letter-spacing: 2.6px; text-transform: uppercase; color: rgb(224, 163, 47); font-weight: 600"
+              >
+                06 — The Margin
+              </div>
+              <div style="width: 24px; height: 1px; background-color: rgb(224, 163, 47)"></div>
+            </div>
+            <div class="grid grid-cols-1 gap-10 md:grid-cols-12 md:gap-8">
+              <div class="md:col-span-7 relative">
+                <div
+                  class="font-display text-amber"
+                  aria-label="4.1 runs per season"
+                  style="
+                    font-size: clamp(140px, 28vw, 240px);
+                    line-height: 0.86;
+                    margin-left: -0.06em;
+                    transform: translateY(0px) scale(1);
+                    transform-origin: left center;
+                    will-change: auto;
+                    transition: none;
+                  "
+                >
+                  4.1
+                </div>
+                <p
+                  class="font-mono-brand text-slate-brand"
+                  style="font-size: 9.5px; letter-spacing: 1.6px; text-transform: uppercase; margin-top: 8px"
+                >
+                  Runs per season
+                </p>
+              </div>
+              <div class="md:col-span-5">
+                <p class="font-body text-chalk" style="font-size: 16px; max-width: 68ch">
+                  That is the real number, and it is smaller than any consultant will try to sell you. Four runs across a season sounds like
+                  nothing — until you remember that most bracket weekends turn on a single run.
+                </p>
+                <p class="font-body text-chalk mt-5" style="font-size: 16px; max-width: 68ch">
+                  The big one is roster construction. Picking the wrong players for a roster costs several times what a lineup card ever
+                  will, and it is the decision most exposed to who a coach already knows. That is the one worth doing blind.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="bg-chalk" id="deliverables" style="padding-top: 96px; padding-bottom: 96px">
+          <div class="mx-auto px-6 md:px-10">
+            <div class="flex flex-col gap-1 mb-4">
+              <div
+                class="font-mono-brand"
+                style="font-size: 10px; letter-spacing: 2.6px; text-transform: uppercase; color: rgb(31, 67, 112); font-weight: 600"
+              >
+                07 — Deliverables
+              </div>
+              <div style="width: 24px; height: 1px; background-color: rgb(31, 67, 112)"></div>
+            </div>
+            <h2 class="font-display text-graphite" style="font-size: 44px; line-height: 0.86">What arrives, and what it looks like</h2>
+            <div class="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-4">
+              <a
+                href="reports/scouting-benchmark-evaluation.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cl-sample-panel focus-ring rounded-[12px]"
+                style="
+                  background: rgb(26, 34, 40);
+                  border: 1px solid rgb(44, 54, 62);
+                  padding: 16px;
+                  display: flex;
+                  flex-direction: column;
+                  text-decoration: none;
+                  opacity: 1;
+                  transform: none;
+                  transition:
+                    opacity 500ms cubic-bezier(0.22, 1, 0.36, 1),
+                    transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
+                "
+                ><span class="font-mono-brand text-amber" style="font-size: 9.5px; letter-spacing: 1.6px; text-transform: uppercase"
+                  >Athlete Profile</span
+                >
+                <h3 class="font-display text-chalk mt-3" style="font-size: 19px; line-height: 0.95">Scouting &amp; Benchmark Evaluation</h3>
+                <p class="font-body mt-3" style="font-size: 12px; color: rgb(143, 160, 172)">
+                  One athlete, full season, benchmarked against a 50-player cohort.
+                </p>
+                <span
+                  class="font-mono-brand text-slate-brand mt-3 self-start"
+                  style="
+                    font-size: 9.5px;
+                    letter-spacing: 1px;
+                    text-transform: uppercase;
+                    border: 1px solid rgb(44, 54, 62);
+                    border-radius: 5px;
+                    padding: 3px 7px;
+                  "
+                  >PDF · 2 pp</span
+                >
+                <div style="margin-top: 16px"></div>
+                <span
+                  class="cl-read-btn font-mono-brand flex items-center justify-center gap-2"
+                  style="
+                    background: rgb(224, 163, 47);
+                    color: rgb(26, 34, 40);
+                    border-radius: 10px;
+                    padding: 12px 0px;
+                    font-size: 11px;
+                    letter-spacing: 1.4px;
+                    text-transform: uppercase;
+                    font-weight: 600;
+                    width: 100%;
+                    transition: background 200ms cubic-bezier(0.65, 0, 0.35, 1);
+                  "
+                  ><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#1A2228" stroke-width="1.9">
+                    <path d="M14 2.5H7a2 2 0 00-2 2v15a2 2 0 002 2h10a2 2 0 002-2V7.5z"></path>
+                    <path d="M14 2.5v5h5"></path></svg
+                  >Read the full report</span
+                ></a
+              ><a
+                href="reports/end-of-season-team-report.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cl-sample-panel focus-ring rounded-[12px]"
+                style="
+                  background: rgb(26, 34, 40);
+                  border: 1px solid rgb(44, 54, 62);
+                  padding: 16px;
+                  display: flex;
+                  flex-direction: column;
+                  text-decoration: none;
+                  opacity: 1;
+                  transform: none;
+                  transition:
+                    opacity 500ms cubic-bezier(0.22, 1, 0.36, 1) 50ms,
+                    transform 500ms cubic-bezier(0.22, 1, 0.36, 1) 50ms;
+                "
+                ><span class="font-mono-brand text-amber" style="font-size: 9.5px; letter-spacing: 1.6px; text-transform: uppercase"
+                  >Team Evaluation</span
+                >
+                <h3 class="font-display text-chalk mt-3" style="font-size: 19px; line-height: 0.95">End-of-Season Team Report</h3>
+                <p class="font-body mt-3" style="font-size: 12px; color: rgb(143, 160, 172)">
+                  Every qualifying player ranked across all three phases.
+                </p>
+                <span
+                  class="font-mono-brand text-slate-brand mt-3 self-start"
+                  style="
+                    font-size: 9.5px;
+                    letter-spacing: 1px;
+                    text-transform: uppercase;
+                    border: 1px solid rgb(44, 54, 62);
+                    border-radius: 5px;
+                    padding: 3px 7px;
+                  "
+                  >PDF · 4 pp</span
+                >
+                <div style="margin-top: 16px"></div>
+                <span
+                  class="cl-read-btn font-mono-brand flex items-center justify-center gap-2"
+                  style="
+                    background: rgb(224, 163, 47);
+                    color: rgb(26, 34, 40);
+                    border-radius: 10px;
+                    padding: 12px 0px;
+                    font-size: 11px;
+                    letter-spacing: 1.4px;
+                    text-transform: uppercase;
+                    font-weight: 600;
+                    width: 100%;
+                    transition: background 200ms cubic-bezier(0.65, 0, 0.35, 1);
+                  "
+                  ><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#1A2228" stroke-width="1.9">
+                    <path d="M14 2.5H7a2 2 0 00-2 2v15a2 2 0 002 2h10a2 2 0 002-2V7.5z"></path>
+                    <path d="M14 2.5v5h5"></path></svg
+                  >Read the full report</span
+                ></a
+              ><a
+                href="reports/batting-order-blueprint.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cl-sample-panel focus-ring rounded-[12px]"
+                style="
+                  background: rgb(26, 34, 40);
+                  border: 1px solid rgb(44, 54, 62);
+                  padding: 16px;
+                  display: flex;
+                  flex-direction: column;
+                  text-decoration: none;
+                  opacity: 1;
+                  transform: none;
+                  transition:
+                    opacity 500ms cubic-bezier(0.22, 1, 0.36, 1) 100ms,
+                    transform 500ms cubic-bezier(0.22, 1, 0.36, 1) 100ms;
+                "
+                ><span class="font-mono-brand text-amber" style="font-size: 9.5px; letter-spacing: 1.6px; text-transform: uppercase"
+                  >Lineup Optimization</span
+                >
+                <h3 class="font-display text-chalk mt-3" style="font-size: 19px; line-height: 0.95">Batting Order Blueprint</h3>
+                <p class="font-body mt-3" style="font-size: 12px; color: rgb(143, 160, 172)">
+                  Before and after, with the rationale for every move.
+                </p>
+                <span
+                  class="font-mono-brand text-slate-brand mt-3 self-start"
+                  style="
+                    font-size: 9.5px;
+                    letter-spacing: 1px;
+                    text-transform: uppercase;
+                    border: 1px solid rgb(44, 54, 62);
+                    border-radius: 5px;
+                    padding: 3px 7px;
+                  "
+                  >PDF · 1 p</span
+                >
+                <div style="margin-top: 16px"></div>
+                <span
+                  class="cl-read-btn font-mono-brand flex items-center justify-center gap-2"
+                  style="
+                    background: rgb(224, 163, 47);
+                    color: rgb(26, 34, 40);
+                    border-radius: 10px;
+                    padding: 12px 0px;
+                    font-size: 11px;
+                    letter-spacing: 1.4px;
+                    text-transform: uppercase;
+                    font-weight: 600;
+                    width: 100%;
+                    transition: background 200ms cubic-bezier(0.65, 0, 0.35, 1);
+                  "
+                  ><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#1A2228" stroke-width="1.9">
+                    <path d="M14 2.5H7a2 2 0 00-2 2v15a2 2 0 002 2h10a2 2 0 002-2V7.5z"></path>
+                    <path d="M14 2.5v5h5"></path></svg
+                  >Read the full report</span
+                ></a
+              ><a
+                href="reports/summer-strength-glove-work-report.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cl-sample-panel focus-ring rounded-[12px]"
+                style="
+                  background: rgb(26, 34, 40);
+                  border: 1px solid rgb(44, 54, 62);
+                  padding: 16px;
+                  display: flex;
+                  flex-direction: column;
+                  text-decoration: none;
+                  opacity: 1;
+                  transform: none;
+                  transition:
+                    opacity 500ms cubic-bezier(0.22, 1, 0.36, 1) 150ms,
+                    transform 500ms cubic-bezier(0.22, 1, 0.36, 1) 150ms;
+                "
+                ><span class="font-mono-brand text-amber" style="font-size: 9.5px; letter-spacing: 1.6px; text-transform: uppercase"
+                  >Athlete Assessment</span
+                >
+                <h3 class="font-display text-chalk mt-3" style="font-size: 19px; line-height: 0.95">
+                  Summer Strength &amp; Glove Work Report
+                </h3>
+                <p class="font-body mt-3" style="font-size: 12px; color: rgb(143, 160, 172)">
+                  One athlete benchmarked against a 30-player summer program, with before-and-after testing.
+                </p>
+                <span
+                  class="font-mono-brand text-slate-brand mt-3 self-start"
+                  style="
+                    font-size: 9.5px;
+                    letter-spacing: 1px;
+                    text-transform: uppercase;
+                    border: 1px solid rgb(44, 54, 62);
+                    border-radius: 5px;
+                    padding: 3px 7px;
+                  "
+                  >PDF · 2 pp</span
+                >
+                <div style="margin-top: 16px"></div>
+                <span
+                  class="cl-read-btn font-mono-brand flex items-center justify-center gap-2"
+                  style="
+                    background: rgb(224, 163, 47);
+                    color: rgb(26, 34, 40);
+                    border-radius: 10px;
+                    padding: 12px 0px;
+                    font-size: 11px;
+                    letter-spacing: 1.4px;
+                    text-transform: uppercase;
+                    font-weight: 600;
+                    width: 100%;
+                    transition: background 200ms cubic-bezier(0.65, 0, 0.35, 1);
+                  "
+                  ><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#1A2228" stroke-width="1.9">
+                    <path d="M14 2.5H7a2 2 0 00-2 2v15a2 2 0 002 2h10a2 2 0 002-2V7.5z"></path>
+                    <path d="M14 2.5v5h5"></path></svg
+                  >Read the full report</span
+                ></a
+              >
+            </div>
+            <p class="font-body text-slate-brand mt-4" style="font-size: 13px">Tryout audit sample available on request.</p>
+            <div class="mt-12 grid grid-cols-1 gap-5 md:grid-cols-2">
+              <div
+                class="bg-white-brand rounded-[12px]"
+                style="
+                  border: 1px solid rgb(214, 220, 224);
+                  padding: 28px;
+                  opacity: 1;
+                  transform: none;
+                  transition:
+                    opacity 600ms cubic-bezier(0.22, 1, 0.36, 1) 150ms,
+                    transform 600ms cubic-bezier(0.22, 1, 0.36, 1) 150ms;
+                "
+              >
+                <h3 class="font-display text-graphite" style="font-size: 22px; line-height: 0.95">The player performance profile</h3>
+                <p class="font-body text-graphite mt-4" style="font-size: 16px; max-width: 68ch">
+                  A full-season written report on one player: hitting and pitching lines, advanced rates, competition context, sample-size
+                  confidence bands, and a ranked list of development priorities. Optional add-on: benchmarking against any standard you name
+                  — existing teams, all-star squads, leagues, All-State rosters, national teams.
+                </p>
+              </div>
+              <div
+                class="bg-white-brand rounded-[12px]"
+                style="
+                  border: 1px solid rgb(214, 220, 224);
+                  padding: 28px;
+                  opacity: 1;
+                  transform: none;
+                  transition:
+                    opacity 600ms cubic-bezier(0.22, 1, 0.36, 1) 200ms,
+                    transform 600ms cubic-bezier(0.22, 1, 0.36, 1) 200ms;
+                "
+              >
+                <h3 class="font-display text-graphite" style="font-size: 22px; line-height: 0.95">End-of-season team evaluation</h3>
+                <p class="font-body text-graphite mt-4" style="font-size: 16px; max-width: 68ch">
+                  Every qualifying player ranked across all three phases, with written findings explaining where the model disagrees with
+                  the eye test and why. Built so a coach can hand it to a parent.
+                </p>
+              </div>
+              <div
+                class="bg-white-brand rounded-[12px]"
+                style="
+                  border: 1px solid rgb(214, 220, 224);
+                  padding: 28px;
+                  opacity: 1;
+                  transform: none;
+                  transition:
+                    opacity 600ms cubic-bezier(0.22, 1, 0.36, 1) 250ms,
+                    transform 600ms cubic-bezier(0.22, 1, 0.36, 1) 250ms;
+                "
+              >
+                <h3 class="font-display text-graphite" style="font-size: 22px; line-height: 0.95">Coaching and operational advisory</h3>
+                <p class="font-body text-graphite mt-4" style="font-size: 16px; max-width: 68ch">
+                  Team selection, tryout audits, and roster construction run against the numbers that existed at the time of the decision.
+                </p>
+              </div>
+              <div
+                class="bg-white-brand rounded-[12px]"
+                style="
+                  border: 1px solid rgb(214, 220, 224);
+                  padding: 28px;
+                  opacity: 1;
+                  transform: none;
+                  transition:
+                    opacity 600ms cubic-bezier(0.22, 1, 0.36, 1) 300ms,
+                    transform 600ms cubic-bezier(0.22, 1, 0.36, 1) 300ms;
+                "
+              >
+                <h3 class="font-display text-graphite" style="font-size: 22px; line-height: 0.95">Optimized lineups and rotations</h3>
+                <p class="font-body text-graphite mt-4" style="font-size: 16px; max-width: 68ch">
+                  Sabermetric batting orders built to maximize run production, and pitching rotations built around arm health first.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="scorebook-texture bg-graphite" id="confidence" style="padding-top: 96px; padding-bottom: 96px">
+          <div class="mx-auto px-6 md:px-10">
+            <div class="flex flex-col gap-1 mb-4">
+              <div
+                class="font-mono-brand"
+                style="font-size: 10px; letter-spacing: 2.6px; text-transform: uppercase; color: rgb(224, 163, 47); font-weight: 600"
+              >
+                08 — Confidence
+              </div>
+              <div style="width: 24px; height: 1px; background-color: rgb(224, 163, 47)"></div>
+            </div>
+            <h2 class="font-display text-chalk" style="font-size: 44px; line-height: 0.86">DATA INTEGRITY &amp; SAMPLE CONTEXT</h2>
+            <p class="font-body mt-6" style="font-size: 16px; max-width: 68ch; color: rgb(242, 244, 245)">
+              Not all statistics stabilize at the same rate. Knowing which ones have settled and which ones have not is the difference
+              between data and intelligence.
+            </p>
+            <div
+              class="mt-6 rounded-[12px] overflow-x-auto"
+              style="background: rgb(35, 44, 51); border: 1px solid rgb(44, 54, 62); max-width: 720px"
+            >
+              <table class="w-full font-mono-brand" style="font-size: 13px; border-collapse: collapse">
+                <thead>
+                  <tr style="border-bottom: 1px solid rgb(44, 54, 62)">
+                    <th
+                      class="text-left"
+                      style="
+                        padding: 14px 16px;
+                        font-size: 10px;
+                        letter-spacing: 1.6px;
+                        text-transform: uppercase;
+                        color: rgb(224, 163, 47);
+                        font-weight: 600;
+                      "
+                    >
+                      Sample Depth
+                    </th>
+                    <th
+                      class="text-left"
+                      style="
+                        padding: 14px 16px;
+                        font-size: 10px;
+                        letter-spacing: 1.6px;
+                        text-transform: uppercase;
+                        color: rgb(224, 163, 47);
+                        font-weight: 600;
+                      "
+                    >
+                      Typical
+                    </th>
+                    <th
+                      class="text-left"
+                      style="
+                        padding: 14px 16px;
+                        font-size: 10px;
+                        letter-spacing: 1.6px;
+                        text-transform: uppercase;
+                        color: rgb(224, 163, 47);
+                        font-weight: 600;
+                      "
+                    >
+                      What It Supports
+                    </th>
+                    <th
+                      class="text-left"
+                      style="
+                        padding: 14px 16px;
+                        font-size: 10px;
+                        letter-spacing: 1.6px;
+                        text-transform: uppercase;
+                        color: rgb(224, 163, 47);
+                        font-weight: 600;
+                      "
+                    >
+                      Confidence
+                    </th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr
+                    style="
+                      border-bottom: 1px solid rgb(44, 54, 62);
+                      opacity: 1;
+                      transform: none;
+                      transition:
+                        opacity 500ms cubic-bezier(0.22, 1, 0.36, 1),
+                        transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
+                    "
+                  >
+                    <td class="text-chalk" style="padding: 14px 16px; font-variant-numeric: tabular-nums">Full season</td>
+                    <td class="text-chalk" style="padding: 14px 16px; font-variant-numeric: tabular-nums">~100 AB</td>
+                    <td class="text-chalk" style="padding: 14px 16px">Developmental curves and true talent level</td>
+                    <td style="padding: 14px 16px; color: rgb(224, 163, 47); font-variant-numeric: tabular-nums">High</td>
+                  </tr>
+                  <tr
+                    style="
+                      border-bottom: 1px solid rgb(44, 54, 62);
+                      opacity: 1;
+                      transform: none;
+                      transition:
+                        opacity 500ms cubic-bezier(0.22, 1, 0.36, 1) 60ms,
+                        transform 500ms cubic-bezier(0.22, 1, 0.36, 1) 60ms;
+                    "
+                  >
+                    <td class="text-chalk" style="padding: 14px 16px; font-variant-numeric: tabular-nums">Extended weekend</td>
+                    <td class="text-chalk" style="padding: 14px 16px; font-variant-numeric: tabular-nums">~6 IP / 12 AB</td>
+                    <td class="text-chalk" style="padding: 14px 16px">Approach, zone control, plate discipline</td>
+                    <td style="padding: 14px 16px; color: rgb(242, 244, 245); font-variant-numeric: tabular-nums">Moderate</td>
+                  </tr>
+                  <tr
+                    style="
+                      border-bottom-width: medium;
+                      border-bottom-style: none;
+                      border-bottom-color: currentcolor;
+                      opacity: 1;
+                      transform: none;
+                      transition:
+                        opacity 500ms cubic-bezier(0.22, 1, 0.36, 1) 120ms,
+                        transform 500ms cubic-bezier(0.22, 1, 0.36, 1) 120ms;
+                    "
+                  >
+                    <td class="text-chalk" style="padding: 14px 16px; font-variant-numeric: tabular-nums">Single outing</td>
+                    <td class="text-chalk" style="padding: 14px 16px; font-variant-numeric: tabular-nums">3-6 IP or 2-4 AB</td>
+                    <td class="text-chalk" style="padding: 14px 16px">Mechanical trends, watched not concluded</td>
+                    <td style="padding: 14px 16px; color: rgb(124, 139, 150); font-variant-numeric: tabular-nums">Early</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <h3 class="font-display mt-16" style="font-size: 22px; line-height: 1.1; color: rgb(242, 244, 245)">
+              DATA SCIENCE MEETS REAL-WORLD EXPERIENCE
+            </h3>
+            <p class="font-body text-chalk mt-6" style="font-size: 16px; max-width: 68ch">
+              Walk rate and strikeout rate settle early. Batting average and a short-stint ERA move on luck long after. Reading one as
+              though it were the other is how a good player gets cut and a lucky one gets promoted.
+            </p>
+            <div class="mt-6" style="display: flex; flex-direction: column; gap: 20px">
+              <p class="font-body text-chalk" style="font-size: 16px; max-width: 68ch">
+                <span style="font-weight: 700">Age-appropriate baselines.</span> Thresholds built for youth and prep baseball, not borrowed
+                from professional models.
+              </p>
+              <p class="font-body text-chalk" style="font-size: 16px; max-width: 68ch">
+                <span style="font-weight: 700">Signal over noise.</span> Isolating repeatable skill from tournament variance.
+              </p>
+            </div>
+            <p class="font-body text-chalk mt-10" style="font-size: 16px; max-width: 68ch">
+              Our reports state the reliability threshold for every stat shown.
+            </p>
+          </div>
+        </section>
+        <section id="contact" style="background: rgb(242, 244, 245); padding-top: 96px; padding-bottom: 96px">
+          <div class="mx-auto px-6 md:px-10 max-w-[1440px]">
+            <div class="flex flex-col gap-1 mb-4">
+              <div
+                class="font-mono-brand"
+                style="font-size: 10px; letter-spacing: 2.6px; text-transform: uppercase; color: rgb(31, 67, 112); font-weight: 600"
+              >
+                09 — Start
+              </div>
+              <div style="width: 24px; height: 1px; background-color: rgb(31, 67, 112)"></div>
+            </div>
+            <h2
+              class="font-display text-graphite uppercase"
+              style="font-size: 44px; line-height: 0.86; color: rgb(26, 34, 40); max-width: 900px"
+            >
+              Tell us what decision you are trying to make
+            </h2>
+            <p class="font-body" style="font-size: 16px; max-width: 68ch; color: rgb(26, 34, 40); margin-top: 20px">
+              We will tell you whether the data can answer it before you pay for the answer.
+            </p>
+            <form
+              id="contact-form"
+              style="
+                background: rgb(255, 255, 255);
+                border: 1px solid rgb(214, 220, 224);
+                border-radius: 12px;
+                padding: 28px;
+                max-width: 640px;
+                margin-top: 32px;
+                display: flex;
+                flex-direction: column;
+                gap: 18px;
+              "
+            >
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-[18px]">
+                <div>
+                  <label
+                    for="contact-first-name"
+                    style="
+                      font-size: 10px;
+                      letter-spacing: 1.6px;
+                      text-transform: uppercase;
+                      color: rgb(124, 139, 150);
+                      font-weight: 600;
+                      margin-bottom: 6px;
+                      font-family: var(--font-mono, &quot;IBM Plex Mono&quot;), monospace;
+                    "
+                    >First name</label
+                  ><input
+                    id="contact-first-name"
+                    name="first_name"
+                    type="text"
+                    required=""
+                    style="
+                      width: 100%;
+                      border: 1px solid rgb(214, 220, 224);
+                      border-radius: 8px;
+                      padding: 12px;
+                      font-size: 15px;
+                      font-family: var(--font-body, &quot;IBM Plex Sans&quot;), sans-serif;
+                      color: rgb(26, 34, 40);
+                      background: rgb(255, 255, 255);
+                      outline: none;
+                      transition: border-color 160ms;
+                    "
+                  />
+                </div>
+                <div>
+                  <label
+                    for="contact-last-name"
+                    style="
+                      font-size: 10px;
+                      letter-spacing: 1.6px;
+                      text-transform: uppercase;
+                      color: rgb(124, 139, 150);
+                      font-weight: 600;
+                      margin-bottom: 6px;
+                      font-family: var(--font-mono, &quot;IBM Plex Mono&quot;), monospace;
+                    "
+                    >Last name</label
+                  ><input
+                    id="contact-last-name"
+                    name="last_name"
+                    type="text"
+                    required=""
+                    style="
+                      width: 100%;
+                      border: 1px solid rgb(214, 220, 224);
+                      border-radius: 8px;
+                      padding: 12px;
+                      font-size: 15px;
+                      font-family: var(--font-body, &quot;IBM Plex Sans&quot;), sans-serif;
+                      color: rgb(26, 34, 40);
+                      background: rgb(255, 255, 255);
+                      outline: none;
+                      transition: border-color 160ms;
+                    "
+                  />
+                </div>
+              </div>
+              <div>
+                <label
+                  for="contact-email"
+                  style="
+                    font-size: 10px;
+                    letter-spacing: 1.6px;
+                    text-transform: uppercase;
+                    color: rgb(124, 139, 150);
+                    font-weight: 600;
+                    margin-bottom: 6px;
+                    font-family: var(--font-mono, &quot;IBM Plex Mono&quot;), monospace;
+                  "
+                  >Email</label
+                ><input
+                  id="contact-email"
+                  name="email"
+                  type="email"
+                  required=""
+                  pattern="^[^\s@]+@[^\s@]+\.[^\s@]+$"
+                  style="
+                    width: 100%;
+                    border: 1px solid rgb(214, 220, 224);
+                    border-radius: 8px;
+                    padding: 12px;
+                    font-size: 15px;
+                    font-family: var(--font-body, &quot;IBM Plex Sans&quot;), sans-serif;
+                    color: rgb(26, 34, 40);
+                    background: rgb(255, 255, 255);
+                    outline: none;
+                    transition: border-color 160ms;
+                  "
+                />
+              </div>
+              <div>
+                <label
+                  for="contact-phone"
+                  style="
+                    font-size: 10px;
+                    letter-spacing: 1.6px;
+                    text-transform: uppercase;
+                    color: rgb(124, 139, 150);
+                    font-weight: 600;
+                    margin-bottom: 6px;
+                    font-family: var(--font-mono, &quot;IBM Plex Mono&quot;), monospace;
+                  "
+                  >Phone <span style="font-size: 9px; opacity: 0.7">(Optional)</span></label
+                ><input
+                  id="contact-phone"
+                  name="phone"
+                  type="tel"
+                  style="
+                    width: 100%;
+                    border: 1px solid rgb(214, 220, 224);
+                    border-radius: 8px;
+                    padding: 12px;
+                    font-size: 15px;
+                    font-family: var(--font-body, &quot;IBM Plex Sans&quot;), sans-serif;
+                    color: rgb(26, 34, 40);
+                    background: rgb(255, 255, 255);
+                    outline: none;
+                    transition: border-color 160ms;
+                  "
+                />
+              </div>
+              <div>
+                <label
+                  for="contact-org"
+                  style="
+                    font-size: 10px;
+                    letter-spacing: 1.6px;
+                    text-transform: uppercase;
+                    color: rgb(124, 139, 150);
+                    font-weight: 600;
+                    margin-bottom: 6px;
+                    font-family: var(--font-mono, &quot;IBM Plex Mono&quot;), monospace;
+                  "
+                  >Organization or team <span style="font-size: 9px; opacity: 0.7">(Optional)</span></label
+                ><input
+                  id="contact-org"
+                  name="organization"
+                  type="text"
+                  style="
+                    width: 100%;
+                    border: 1px solid rgb(214, 220, 224);
+                    border-radius: 8px;
+                    padding: 12px;
+                    font-size: 15px;
+                    font-family: var(--font-body, &quot;IBM Plex Sans&quot;), sans-serif;
+                    color: rgb(26, 34, 40);
+                    background: rgb(255, 255, 255);
+                    outline: none;
+                    transition: border-color 160ms;
+                  "
+                />
+              </div>
+              <div>
+                <label
+                  for="contact-role"
+                  style="
+                    font-size: 10px;
+                    letter-spacing: 1.6px;
+                    text-transform: uppercase;
+                    color: rgb(124, 139, 150);
+                    font-weight: 600;
+                    margin-bottom: 6px;
+                    font-family: var(--font-mono, &quot;IBM Plex Mono&quot;), monospace;
+                  "
+                  >Role</label
+                ><select
+                  id="contact-role"
+                  name="role"
+                  required=""
+                  style="
+                    width: 100%;
+                    border: 1px solid rgb(214, 220, 224);
+                    border-radius: 8px;
+                    padding: 12px;
+                    font-size: 15px;
+                    font-family: var(--font-body, &quot;IBM Plex Sans&quot;), sans-serif;
+                    color: rgb(26, 34, 40);
+                    background: rgb(255, 255, 255);
+                    outline: none;
+                    transition: border-color 160ms;
+                  "
+                >
+                  <option value="" disabled="" selected="">Select a role</option>
+                  <option value="Parent">Parent</option>
+                  <option value="Head coach">Head coach</option>
+                  <option value="Club director">Club director</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+              <div>
+                <label
+                  for="contact-message"
+                  style="
+                    font-size: 10px;
+                    letter-spacing: 1.6px;
+                    text-transform: uppercase;
+                    color: rgb(124, 139, 150);
+                    font-weight: 600;
+                    margin-bottom: 6px;
+                    font-family: var(--font-mono, &quot;IBM Plex Mono&quot;), monospace;
+                  "
+                  >What are you trying to find out? <span style="font-size: 9px; opacity: 0.7">(Optional)</span></label
+                ><textarea
+                  id="contact-message"
+                  name="message"
+                  rows="4"
+                  style="
+                    width: 100%;
+                    border: 1px solid rgb(214, 220, 224);
+                    border-radius: 8px;
+                    padding: 12px;
+                    font-size: 15px;
+                    font-family: var(--font-body, &quot;IBM Plex Sans&quot;), sans-serif;
+                    color: rgb(26, 34, 40);
+                    background: rgb(255, 255, 255);
+                    outline: none;
+                    transition: border-color 160ms;
+                    resize: vertical;
+                  "
+                ></textarea>
+              </div>
+              <div>
+                <button
+                  type="submit"
+                  class="font-mono-brand"
+                  style="
+                    background: rgb(224, 163, 47);
+                    color: rgb(26, 34, 40);
+                    border-radius: 10px;
+                    padding: 14px 28px;
+                    font-size: 11px;
+                    letter-spacing: 1.4px;
+                    text-transform: uppercase;
+                    font-weight: 600;
+                    transition: background-color 160ms;
+                  "
+                >
+                  Send
+                </button>
+              </div>
+              <p id="contact-status" role="status" class="font-body" style="font-size: 13px; color: #1f4370"></p>
+            </form>
+            <p class="font-body" style="font-size: 12px; color: rgb(124, 139, 150); margin-top: 20px">
+              Or reach us directly at
+              <a href="mailto:info@carolinalefthander.com" style="color: rgb(31, 67, 112); text-decoration: none"
+                >info@carolinalefthander.com</a
+              >
+            </p>
+          </div>
+        </section>
+      </main>
+      <footer class="scorebook-texture bg-graphite" style="padding-top: 96px; padding-bottom: 48px">
+        <div class="mx-auto px-6 md:px-10">
+          <div class="grid grid-cols-1 gap-12 md:grid-cols-2 md:gap-16" style="align-items: start">
+            <div>
+              <div class="font-display text-chalk" style="font-size: 20px; line-height: 0.95">Carolina Lefthander</div>
+              <p class="font-mono-brand text-slate-brand mt-2" style="font-size: 9.5px; letter-spacing: 1.8px; text-transform: uppercase">
+                Independent Player Evaluations
+              </p>
+              <p class="font-body mt-4" style="font-size: 12.5px; color: rgb(143, 160, 172); max-width: 48ch">
+                Written evaluations, blind tryout audits, and optimized lineups for travel baseball.
+              </p>
+              <div class="mt-6 pt-5 flex flex-col" style="border-top: 1px solid rgb(44, 54, 62); gap: 11px">
+                <a
+                  href="https://instagram.com/baseballreeliq"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="focus-ring rounded cl-footer-link"
+                  style="display: flex; align-items: center; gap: 9px; text-decoration: none"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    width="15"
+                    height="15"
+                    fill="none"
+                    stroke="#7C8B96"
+                    stroke-width="1.8"
+                    class="cl-footer-glyph"
+                    style="flex-shrink: 0"
+                  >
+                    <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                    <path d="M12 8.4a3.6 3.6 0 100 7.2 3.6 3.6 0 000-7.2z"></path>
+                    <circle cx="17.4" cy="6.6" r="1.1" fill="#7C8B96" stroke="none"></circle></svg
+                  ><span class="font-mono-brand cl-footer-text" style="font-size: 11.5px; color: rgb(143, 160, 172); letter-spacing: 0.5px"
+                    >@baseballreeliq</span
+                  ></a
+                ><a
+                  href="mailto:info@carolinalefthander.com"
+                  class="focus-ring rounded cl-footer-link"
+                  style="display: flex; align-items: center; gap: 9px; text-decoration: none"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    width="15"
+                    height="15"
+                    fill="none"
+                    stroke="#E0A32F"
+                    stroke-width="1.8"
+                    class="cl-footer-glyph-amber"
+                    style="flex-shrink: 0"
+                  >
+                    <rect x="2.5" y="4.5" width="19" height="15" rx="2.5"></rect>
+                    <path d="M3 6.5l9 6 9-6"></path></svg
+                  ><span
+                    class="font-mono-brand cl-footer-text-amber"
+                    style="font-size: 11.5px; color: rgb(224, 163, 47); letter-spacing: 0.5px"
+                    >info@carolinalefthander.com</span
+                  ></a
+                >
+              </div>
+              <a
+                href="#contact"
+                class="cl-footer-cta focus-ring font-mono-brand"
+                style="
+                  display: inline-block;
+                  margin-top: 24px;
+                  background: rgb(224, 163, 47);
+                  color: rgb(26, 34, 40);
+                  border-radius: 10px;
+                  padding: 13px 22px;
+                  font-size: 11px;
+                  letter-spacing: 1.4px;
+                  text-transform: uppercase;
+                  font-weight: 600;
+                  text-decoration: none;
+                "
+                >Request an audit</a
+              >
+            </div>
+            <nav>
+              <a
+                href="#hero"
+                class="focus-ring grid w-full items-center text-left"
+                style="
+                  grid-template-columns: 40px 1fr;
+                  padding: 13px 0px;
+                  border-bottom: 1px solid rgb(44, 54, 62);
+                  border-top: 1px solid rgb(44, 54, 62);
+                "
+                ><span class="font-mono-brand text-slate-brand" style="font-size: 11px; font-variant-numeric: tabular-nums">01</span
+                ><span class="font-display text-chalk" style="font-size: 16px; line-height: 1">HOME</span></a
+              ><a
+                href="#services"
+                class="focus-ring grid w-full items-center text-left"
+                style="
+                  grid-template-columns: 40px 1fr;
+                  padding: 13px 0px;
+                  border-bottom: 1px solid rgb(44, 54, 62);
+                  border-top-width: medium;
+                  border-top-style: none;
+                  border-top-color: currentcolor;
+                "
+                ><span class="font-mono-brand text-slate-brand" style="font-size: 11px; font-variant-numeric: tabular-nums">02</span
+                ><span class="font-display text-chalk" style="font-size: 16px; line-height: 1">SERVICES</span></a
+              ><a
+                href="#bias"
+                class="focus-ring grid w-full items-center text-left"
+                style="
+                  grid-template-columns: 40px 1fr;
+                  padding: 13px 0px;
+                  border-bottom: 1px solid rgb(44, 54, 62);
+                  border-top-width: medium;
+                  border-top-style: none;
+                  border-top-color: currentcolor;
+                "
+                ><span class="font-mono-brand text-slate-brand" style="font-size: 11px; font-variant-numeric: tabular-nums">03</span
+                ><span class="font-display text-chalk" style="font-size: 16px; line-height: 1">THE PROBLEM</span></a
+              ><a
+                href="#demo"
+                class="focus-ring grid w-full items-center text-left"
+                style="
+                  grid-template-columns: 40px 1fr;
+                  padding: 13px 0px;
+                  border-bottom: 1px solid rgb(44, 54, 62);
+                  border-top-width: medium;
+                  border-top-style: none;
+                  border-top-color: currentcolor;
+                "
+                ><span class="font-mono-brand text-slate-brand" style="font-size: 11px; font-variant-numeric: tabular-nums">04</span
+                ><span class="font-display text-chalk" style="font-size: 16px; line-height: 1">DEMONSTRATION</span></a
+              ><a
+                href="#method"
+                class="focus-ring grid w-full items-center text-left"
+                style="
+                  grid-template-columns: 40px 1fr;
+                  padding: 13px 0px;
+                  border-bottom: 1px solid rgb(44, 54, 62);
+                  border-top-width: medium;
+                  border-top-style: none;
+                  border-top-color: currentcolor;
+                "
+                ><span class="font-mono-brand text-slate-brand" style="font-size: 11px; font-variant-numeric: tabular-nums">05</span
+                ><span class="font-display text-chalk" style="font-size: 16px; line-height: 1">METHODOLOGY</span></a
+              ><a
+                href="#margin"
+                class="focus-ring grid w-full items-center text-left"
+                style="
+                  grid-template-columns: 40px 1fr;
+                  padding: 13px 0px;
+                  border-bottom: 1px solid rgb(44, 54, 62);
+                  border-top-width: medium;
+                  border-top-style: none;
+                  border-top-color: currentcolor;
+                "
+                ><span class="font-mono-brand text-slate-brand" style="font-size: 11px; font-variant-numeric: tabular-nums">06</span
+                ><span class="font-display text-chalk" style="font-size: 16px; line-height: 1">THE MARGIN</span></a
+              ><a
+                href="#deliverables"
+                class="focus-ring grid w-full items-center text-left"
+                style="
+                  grid-template-columns: 40px 1fr;
+                  padding: 13px 0px;
+                  border-bottom: 1px solid rgb(44, 54, 62);
+                  border-top-width: medium;
+                  border-top-style: none;
+                  border-top-color: currentcolor;
+                "
+                ><span class="font-mono-brand text-slate-brand" style="font-size: 11px; font-variant-numeric: tabular-nums">07</span
+                ><span class="font-display text-chalk" style="font-size: 16px; line-height: 1">DELIVERABLES</span></a
+              ><a
+                href="#confidence"
+                class="focus-ring grid w-full items-center text-left"
+                style="
+                  grid-template-columns: 40px 1fr;
+                  padding: 13px 0px;
+                  border-bottom: 1px solid rgb(44, 54, 62);
+                  border-top-width: medium;
+                  border-top-style: none;
+                  border-top-color: currentcolor;
+                "
+                ><span class="font-mono-brand text-slate-brand" style="font-size: 11px; font-variant-numeric: tabular-nums">08</span
+                ><span class="font-display text-chalk" style="font-size: 16px; line-height: 1">CONFIDENCE</span></a
+              ><a
+                href="#contact"
+                class="focus-ring grid w-full items-center text-left"
+                style="
+                  grid-template-columns: 40px 1fr;
+                  padding: 13px 0px;
+                  border-bottom: 1px solid rgb(44, 54, 62);
+                  border-top-width: medium;
+                  border-top-style: none;
+                  border-top-color: currentcolor;
+                "
+                ><span class="font-mono-brand text-slate-brand" style="font-size: 11px; font-variant-numeric: tabular-nums">09</span
+                ><span class="font-display text-chalk" style="font-size: 16px; line-height: 1">START</span></a
+              >
+            </nav>
+          </div>
+          <div
+            class="mt-12 pt-6 font-mono-brand"
+            style="
+              font-size: 9.5px;
+              letter-spacing: 1.3px;
+              text-transform: uppercase;
+              color: rgb(93, 107, 118);
+              border-top: 1px solid rgb(44, 54, 62);
+            "
+          >
+            © 2026 Carolina Lefthander LLC
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script src="site.js"></script>
+  </body>
+</html>
