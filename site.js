@@ -27,9 +27,9 @@
   const moveHeader = () => {
     const y = scrollY, small = y > 120;
     header.style.height = small ? '64px' : '80px';
-    header.style.borderColor = small ? '#2C363E' : 'transparent';
+    header.style.borderColor = small ? '#26375f' : 'transparent';
     header.style.transform = small && y > lastY && y > 200 ? 'translateY(-100%)' : '';
-    logo.style.height = small ? '24px' : '30px';
+    logo.style.height = small ? '38px' : '46px';
     lastY = y;
   };
 
@@ -43,8 +43,8 @@
   const STAGES = [
     [0.1, "THE COACH'S LIST", '#B23A2F', 'Order submitted before any grading'],
     [0.32, 'NAMES REMOVED', '#7C8B96', 'Identifiers stripped from the sheet'],
-    [0.55, 'GRADED BLIND', '#E0A32F', 'Re-sorted on offensive impact rating alone'],
-    [2, 'THE ORDER THAT CAME BACK', '#E0A32F', 'Four players moved three spots or more'],
+    [0.55, 'GRADED BLIND', '#06e9d2', 'Re-sorted on offensive impact rating alone'],
+    [2, 'THE ORDER THAT CAME BACK', '#06e9d2', 'Four players moved three spots or more'],
   ];
   const hint = $('scroll-hint');
   let hintDone = false;
@@ -100,23 +100,23 @@
       const at = data ? best : feel, bad = !data && (at === 2 || at === 3), star = data && i in TAGS;
       row.style.transition = still.matches ? 'none' : `transform 550ms cubic-bezier(.22,1,.36,1) ${i * 30}ms`;
       row.style.transform = `translateY(${at * 44}px)`;
-      fill.style.background = data ? 'rgba(224,163,47,.3)' : bad ? 'rgba(178,58,47,.2)' : 'rgba(124,139,150,.2)';
-      line.style.borderLeft = '2px solid ' + (bad ? '#B23A2F' : star ? '#E0A32F' : 'transparent');
-      line.style.background = bad ? 'rgba(178,58,47,.06)' : star ? 'rgba(224,163,47,.07)' : 'transparent';
+      fill.style.background = data ? 'rgba(6,233,210,.3)' : bad ? 'rgba(178,58,47,.2)' : 'rgba(124,139,150,.2)';
+      line.style.borderLeft = '2px solid ' + (bad ? '#B23A2F' : star ? '#06e9d2' : 'transparent');
+      line.style.background = bad ? 'rgba(178,58,47,.06)' : star ? 'rgba(6,233,210,.07)' : 'transparent';
       slot.textContent = at + 1;
       who.querySelector('span')?.remove();
       if (star) {
         const tag = document.createElement('span');
-        tag.style.cssText = 'font-size:10.5px;color:#B07C14;margin-left:8px'; tag.textContent = TAGS[i];
+        tag.style.cssText = 'font-size:10.5px;color:#0b7f78;margin-left:8px'; tag.textContent = TAGS[i];
         who.append(tag);
       }
-      slg.style.color = star ? '#B07C14' : '#5D6B76';
+      slg.style.color = star ? '#0b7f78' : '#5D6B76';
       const d = feel - best;
       move.textContent = !data ? '' : d > 0 ? '▲' + d : d < 0 ? '▼' + -d : '—';
-      move.style.color = d > 0 ? '#B07C14' : d < 0 ? '#B23A2F' : '#B9C2C8';
+      move.style.color = d > 0 ? '#0b7f78' : d < 0 ? '#B23A2F' : '#B9C2C8';
     });
     verdict.textContent = data ? '+4.1 runs per season' : '2 spots set by reputation';
-    verdict.style.color = data ? '#E0A32F' : '#B23A2F';
+    verdict.style.color = data ? '#06e9d2' : '#B23A2F';
   };
   tabs.forEach(t => { t.onclick = () => showLineup(t.dataset.mode); });
   showLineup('feel');
