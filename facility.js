@@ -20,7 +20,7 @@
     $('family').innerHTML = `<h3>December report</h3>${clip('swing', "A real Swing Check: Bryan Nieves in the cage, with Jamie Hemingway's feedback on the video")}<blockquote><img src="assets/jamie.jpg" alt="Jamie Hemingway"${note === JAMIE ? '' : ' hidden'}><div><p id="said"></p><cite>${note === JAMIE ? 'Jamie Hemingway, former pro' : 'Your coach'}</cite></div></blockquote><p class="tip"><b>At home</b> Step and pull your hands back together. Slow, no bat.</p><div id="tests"></div><button class="btn" id="to-share">Share the numbers</button>`;
     $('said').textContent = note; tests(); watchClips($('family'));
   };
-  const tests = () => { $('tests').innerHTML = `<h4>The numbers</h4>${Object.entries(TESTS).map(([k, [n, u]]) => { const [d, c] = change(k); return `<button class="row" data-pick="${k}" aria-pressed="${k === pick}"><span>${n}<small>${u}</small></span><b>${txt(k, saved[k])}</b><em class="${c}">${d}</em></button>`; }).join('')}${graph(pick)}`; };
+  const tests = () => { $('tests').innerHTML = `${Object.entries(TESTS).map(([k, [n, u]]) => { const [d, c] = change(k); return `<button class="row" data-pick="${k}" aria-pressed="${k === pick}"><span>${n}<small>${u}</small></span><b>${txt(k, saved[k])}</b><em class="${c}">${d}</em></button>`; }).join('')}${graph(pick)}`; };
   const share = () => {
     const on = Object.keys(TESTS).filter(k => shown[k]), lead = on.includes(pick) ? pick : on[0], [n, u] = TESTS[lead], [d] = change(lead);
     $('share').innerHTML = `<div class="poster"><p class="nm">December</p><p class="lead"><b>${txt(lead, saved[lead])}</b><span>${u}<br>${n}</span></p><p class="since">${d} ${u} since ${DATES[0]}</p>${graph(lead, 300, 110)}<div class="rest">${on.filter(k => k !== lead).map(k => `<span><b>${txt(k, saved[k])}</b> ${TESTS[k][1]}<br>${TESTS[k][0]}</span>`).join('')}</div><p class="yours">Your logo here</p></div><div class="flip"><p>Pick what shows</p>${Object.entries(TESTS).map(([k, [t]]) => `<label><input type="checkbox" id="show-${k}" data-show="${k}"${shown[k] ? ' checked' : ''}> ${t}</label>`).join('')}</div>`;
@@ -39,7 +39,7 @@
   const camp = () => {
     $('group').innerHTML = PICK() + (sport === 'surf'
       ? `<h3>Avery, last day of camp</h3><p>Tap a skill to check it off.</p><div class="skills">${SKILLS.map(([n, on], i) => `<button data-skill="${i}" aria-pressed="${on}"><span>${n}</span>${mark(on)}</button>`).join('')}</div><p class="tally"><b>${SKILLS.filter(x => x[1]).length} of 4</b> skills learned</p>`
-      : `<h3>What do you teach?</h3><p>Type in your own skills. Any sport, any camp.</p><div class="skills">${OWN.map(([, on], i) => `<div><input id="own-${i}" maxlength="22" aria-label="Skill ${i + 1}" placeholder="Skill ${i + 1}"><button data-skill="${i}" aria-pressed="${on}" aria-label="Skill ${i + 1}: ${on ? 'got it' : 'working on it'}">${mark(on)}</button></div>`).join('')}</div><a class="btn" id="set-up" href="#contact">Ask us to set it up</a>`);
+      : `<h3>What do you teach?</h3><p>Type in your own skills.</p><div class="skills">${OWN.map(([, on], i) => `<div><input id="own-${i}" maxlength="22" aria-label="Skill ${i + 1}" placeholder="Skill ${i + 1}"><button data-skill="${i}" aria-pressed="${on}" aria-label="Skill ${i + 1}: ${on ? 'got it' : 'working on it'}">${mark(on)}</button></div>`).join('')}</div><a class="btn" id="set-up" href="#contact">Ask us to set it up</a>`);
     if (sport === 'own') OWN.forEach((x, i) => { const box = $(`own-${i}`); box.value = x[0]; box.oninput = () => { x[0] = box.value; }; });
   };
   const group = () => { if (sport !== 'ball') return camp(); $('group').innerHTML = `${PICK()}<h3>Week 8</h3><p>Pick up to three tests.</p><div class="chips">${ALL.map((n, i) => `<button data-test="${i}" aria-pressed="${picked.includes(i)}">${n}</button>`).join('')}</div><table><thead><tr><th>Athlete</th>${picked.map(i => `<th>${ALL[i]}<small>${UNIT[i]}</small></th>`).join('')}</tr></thead><tbody>${TEAM.map(([n, ...v]) => `<tr><td>${n}</td>${picked.map(i => { const [x, d] = v[i], up = i === 3 ? x.toFixed(2) : x, by = Math.abs(d); return `<td><b>${up}</b><i class="${d > 0 ? 'up' : d < 0 ? 'down' : 'same'}">${d > 0 ? (i === 3 ? 'Faster' : 'Up') : d < 0 ? (i === 3 ? 'Slower' : 'Down') : 'Same'}${by ? ' ' + (i === 3 ? by.toFixed(2) : by) : ''}</i></td>`; }).join('')}</tr>`).join('')}</tbody></table>`; };
@@ -67,14 +67,14 @@
   $('back').innerHTML = `<h3>Remember this one?</h3>${clip('grounder', 'A real practice video: Matthew Nieves charges a ground ball and throws on the run, with the throw traced')}<h4>Good camps to do next</h4><ul><li>Winter hitting<span>Jan</span></li><li>Glove work clinic<span>Feb</span></li><li>Spring break camp<span>Mar</span></li></ul>`; watchClips($('back'));
 
   // ---------- the tour ----------
-  const STEPS = [['family', 'Every family gets a private page', 'Their video, their numbers and what to do at home.'], ['share', 'They share it with your logo', 'Parents choose what gets shared. Friends ask where they train.'], ['group', 'You pick what gets measured', 'Baseball, surf or any sport you teach.'], ['coach', 'Coaches tap it in', 'No messy handwriting to type up later.'], ['mail', 'You send notes, we make the email', 'You approve it before it goes out.'], ['back', 'Bring them back next season', 'A clip from last camp, and what to sign up for next.']];
+  const STEPS = [['family', 'A page for every family'], ['share', 'They share it with your logo'], ['group', 'You pick what gets measured'], ['coach', 'Coaches tap it in'], ['mail', 'Your notes become emails'], ['back', 'Bring them back']];
   let at = 0;
-  $('steps').innerHTML = STEPS.map(([k, t, d]) => `<li><button data-s="${k}"><b>${t}</b><span>${d}</span></button></li>`).join('');
+  $('steps').innerHTML = STEPS.map(([k, t]) => `<li><button data-s="${k}"><b>${t}</b></button></li>`).join('');
   const go = s => {
     at = STEPS.findIndex(x => x[0] === s); $('stage').dataset.on = s;
     for (const p of $('stage').children) p.hidden = p.id !== s;
     for (const b of $('steps').querySelectorAll('button')) b.setAttribute('aria-current', b.dataset.s === s ? 'step' : 'false');
-    $('say-step').innerHTML = `<h3>${STEPS[at][1]}</h3><p>${STEPS[at][2]}</p>`; $('where').textContent = `${at + 1} of ${STEPS.length}`; $('prev').disabled = at === 0; $('next').hidden = at === STEPS.length - 1; $('tour-demo').hidden = !$('next').hidden;
+    $('say-step').innerHTML = `<h3>${STEPS[at][1]}</h3>`; $('where').textContent = `${at + 1} of ${STEPS.length}`; $('prev').disabled = at === 0; $('next').hidden = at === STEPS.length - 1; $('tour-demo').hidden = !$('next').hidden;
   };
   $('steps').onclick = e => { const s = e.target.closest('button')?.dataset.s; if (s) go(s); };
   const move = by => { go(STEPS[(at + by + STEPS.length) % STEPS.length][0]); if ($('say-step').getBoundingClientRect().top < 70) $('say-step').scrollIntoView({ block: 'start' }); };

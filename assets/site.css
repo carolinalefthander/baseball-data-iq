@@ -175,3 +175,7 @@ footer .parent{display:block;font-size:19px;font-weight:650;line-height:1.35}foo
 @media(min-width:901px){.less dl{grid-template-columns:minmax(0,1fr);gap:0}.less dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:16px;align-items:baseline;padding:14px 16px}.less h3{padding-left:16px}}
 @media(max-width:900px){#tour{display:flex;flex-direction:column}#tour .side{order:2}#screen{width:100%}}
 #family .row{min-height:46px}#family .row small{display:inline;margin-left:6px}#family h4{margin-top:4px}
+
+/* fewer words */
+.side{position:sticky;top:88px}#steps button{padding:22px 16px}.doors a{align-content:center;min-height:64px}#say-step{min-height:0!important}#start li b{margin:0}#start li{align-items:center}#family #tests{margin-top:6px}
+@media(max-width:900px){.side{position:static}#steps{display:none}}
