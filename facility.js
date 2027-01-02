@@ -50,7 +50,7 @@
   };
   $('mail').onclick = e => { const b = e.target.closest('[data-go]'); if (b) { mailAt = +b.dataset.go; mail(); $('mail').querySelector('.btn').focus({ preventScroll: true }); } };
 
-  $('back').innerHTML = `<h3>Remember this one?</h3>${clip('homer', 'A real highlight reel: Matthew Nieves hits a home run, with the ball traced')}<h4>Good camps to do next</h4><ul><li>Winter hitting<span>Jan</span></li><li>Glove work clinic<span>Feb</span></li><li>Spring break camp<span>Mar</span></li></ul>`; watchClips($('back'));
+  $('back').innerHTML = `<h3>Remember this one?</h3>${clip('grounder', 'A real practice video: Matthew Nieves charges a ground ball and throws on the run, with the throw traced')}<h4>Good camps to do next</h4><ul><li>Winter hitting<span>Jan</span></li><li>Glove work clinic<span>Feb</span></li><li>Spring break camp<span>Mar</span></li></ul>`; watchClips($('back'));
 
   // ---------- the tour ----------
   const STEPS = [['group', 'You pick what gets measured', "See who's improving and who needs help."], ['coach', 'Coaches tap it in', 'No messy handwriting to type up later.'], ['family', 'Every family gets a private page', 'Their video, their numbers and what to do at home.'], ['share', 'They share it with your logo', 'Parents choose what gets shared. Friends ask where they train.'], ['mail', 'You send notes, we make the email', 'You approve it before it goes out.'], ['back', 'Bring them back next season', 'A clip from last camp, and what to sign up for next.']];
