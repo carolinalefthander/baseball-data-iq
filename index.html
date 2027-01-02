@@ -57,22 +57,31 @@
 </section>
 
 <section id="teams">
-  <div class="top"><h2>For players and teams</h2></div>
-  <div class="pick" id="tools" role="group" aria-label="Show"><button data-show="demo" aria-pressed="true">Batting order</button><button data-show="map" aria-pressed="false">Spray chart</button></div>
+  <div class="top"><h2>For players and teams</h2><p>You send the info. We send the plan.</p></div>
+  <div class="pick" id="tools" role="group" aria-label="Show"><button data-show="demo" aria-pressed="true">Batting order</button><button data-show="pitching" aria-pressed="false">Pitching</button><button data-show="time" aria-pressed="false">Playing time</button><button data-show="map" aria-pressed="false">Spray chart</button></div>
   <div id="demo">
   <p class="how">Drag the hitters. Can you beat ours?</p>
   <div class="card">
-    <ol id="order"></ol>
     <aside>
       <p class="big"><b id="rpg"></b> runs a game</p>
       <div id="meter"><i></i></div>
       <p id="verdict" aria-live="polite"></p>
-      <button class="btn" id="best" data-mode="data">Show the best order</button>
-      <button class="btn line" id="reset">Start over</button>
-      <label class="own"><input type="checkbox" id="own"> Use my own players</label>
-      <p class="fine">Estimates. Made-up players.</p>
+      <div id="style" role="group" aria-label="Batting order"><button data-style="coach">Coach's</button><button id="best" data-mode="data" data-style="runs">Most runs</button><button data-style="speed">Speed</button><button data-style="power">Power</button></div>
     </aside>
+    <ol id="order"></ol>
   </div>
+  </div>
+  <div id="pitching" hidden>
+    <p class="how">Tap your biggest game. It gets your best arms.</p>
+    <div id="games"></div>
+    <p class="how" id="arms-say" aria-live="polite"></p>
+    <div class="chips" id="arms" role="group" aria-label="Pitchers available"></div>
+    <p class="fine">Rest days follow <a href="https://www.mlb.com/pitch-smart/pitching-guidelines">Pitch Smart</a>, ages 11 and 12.</p>
+  </div>
+  <div id="time" hidden>
+    <div class="chips" id="share-time" role="group" aria-label="Playing time"><button data-time="even">Equal time</button><button data-time="mix">Balanced</button><button data-time="win">Win now</button></div>
+    <p class="how" id="least" aria-live="polite"></p>
+    <table id="grid"></table>
   </div>
   <figure id="map" hidden>
     <canvas id="field" role="img" aria-label="Ballpark showing where a sample hitter's 75 balls in play went during one season: 25 singles, 9 doubles, 3 triples and 38 outs"></canvas>
@@ -82,6 +91,8 @@
     <div id="ball" aria-live="polite"></div>
     <figcaption>One hitter, one season. Made-up numbers.</figcaption>
   </figure>
+  <p class="get"><a class="btn" id="get-order" href="#contact">Get a plan for your team</a></p>
+  <p class="fine">Estimates. Made-up players.</p>
 </section>
 
 <section id="reel">
@@ -122,6 +133,7 @@
 <script src="season.js"></script>
 <script src="hitmap.js"></script>
 <script src="lineup.js"></script>
+<script src="plans.js"></script>
 <script src="facility.js"></script>
 <script src="site.js"></script>
 <script src="visits.js"></script>

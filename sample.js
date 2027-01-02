@@ -14,9 +14,10 @@ const SAMPLE = (() => {
     ['Vance', 2, 'RF, P', 66, 19, 2, 0, 0, 16, 11, 12, 10, 10, 8, 1, 12, 54.3, 23, 1],
     ['Keller', 26, 'OF, P', 64, 15, 4, 0, 0, 6, 14, 5, 8, 6, 7, 2, 11, 50.9, 19, 2],
   ];
+  const INDEX = { Ramsey: 67, Okafor: 76, Ellis: 86, Dunleavy: 56, Sato: 82, Brandt: 68, Pruitt: 57, Vance: 66, Keller: 54 }; // sample offensive index, 0 to 100
   const players = LIST.map(([name, no, role, ab, h, d, t, hr, bb, so, sb, ip, k, w, hb, ha, strikes, tc, err]) => {
     const avg = h / ab, obp = (h + bb) / (ab + bb), slg = (h + d + 2 * t + 3 * hr) / ab;
-    return { name, no, role, ab, h, d, t, hr, bb, so, sb, ip, k, w, hb, strikes, tc, err, avg, obp, slg, ops: obp + slg, krate: so / (ab + bb) * 100, whip: (w + ha) / ip, free: (w + hb) / ip * 6, fld: 1 - err / tc };
+    return { name, index: INDEX[name], no, role, ab, h, d, t, hr, bb, so, sb, ip, k, w, hb, strikes, tc, err, avg, obp, slg, ops: obp + slg, krate: so / (ab + bb) * 100, whip: (w + ha) / ip, free: (w + hb) / ip * 6, fld: 1 - err / tc };
   });
   // simple 0 to 100 ratings for the demo, mixed 45/35/20 like the site says
   const scale = (v, lo, hi) => Math.max(0, Math.min(100, 40 + 55 * (v - lo) / (hi - lo)));
