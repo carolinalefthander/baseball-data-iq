@@ -1,5 +1,5 @@
 [
-  {"date": "2027-01-01", "from": "Baseball Data IQ", "title": "Progress reports you can watch", "link": "#facilities", "button": "See a sample report", "video": "swing", "sound": true},
+  {"date": "2027-01-01", "from": "Baseball Data IQ", "title": "Progress reports you can watch", "link": "#facilities", "button": "See how it works", "video": "swing", "sound": true},
   {"date": "2027-01-01", "from": "Baseball Reel IQ", "title": "Landon Travis clears the fence", "link": "https://baseballreeliq.com", "button": "Get a reel like this", "video": "landon"},
   {"date": "2027-01-01", "from": "Baseball Data IQ", "title": "First look: new graphics", "link": "#contact", "button": "Ask about yours", "pictures": ["assets/graphic-map.jpg", "assets/graphic-lineup.jpg", "assets/graphic-growth.jpg"]},
   {"date": "2027-01-01", "from": "Baseball Reel IQ", "title": "Swing help in 12 hours", "link": "https://baseballreeliq.com/rush", "button": "See rush checks"},

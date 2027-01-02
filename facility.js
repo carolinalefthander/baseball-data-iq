@@ -1,4 +1,5 @@
-// "Coaches type it once": a coach's phone, the family page it updates and the picture to share. Made-up athlete.
+// The facility tour: six sample screens that work. Made-up athletes and numbers; the swing video and Jamie's words are real.
+// The email and after-camp screens show what we can set up for a facility, so keep the words that way.
 {
   const $ = id => document.getElementById(id), DATES = ['Oct 10', 'Nov 14', 'Dec 19'];
   const TESTS = { // name, unit, earlier numbers, step, smallest, largest, is lower better
@@ -22,10 +23,49 @@
   const tests = () => { $('tests').innerHTML = `<h4>The numbers</h4>${Object.entries(TESTS).map(([k, [n, u]]) => { const [d, c] = change(k); return `<button class="row" data-pick="${k}" aria-pressed="${k === pick}"><span>${n}<small>${u}</small></span><b>${txt(k, saved[k])}</b><em class="${c}">${d}</em></button>`; }).join('')}${graph(pick)}`; };
   const share = () => {
     const on = Object.keys(TESTS).filter(k => shown[k]), lead = on.includes(pick) ? pick : on[0], [n, u] = TESTS[lead], [d] = change(lead);
-    $('share').innerHTML = `<div class="poster"><p class="nm">December</p><p class="lead"><b>${txt(lead, saved[lead])}</b><span>${u}<br>${n}</span></p><p class="since">${d} ${u} since ${DATES[0]}</p>${graph(lead, 300, 110)}<div class="rest">${on.filter(k => k !== lead).map(k => `<span><b>${txt(k, saved[k])}</b> ${TESTS[k][1]}<br>${TESTS[k][0]}</span>`).join('')}</div><img src="assets/logo.png" alt="Baseball Data IQ" width="92" height="34"></div><div class="flip"><p>Pick what shows</p>${Object.entries(TESTS).map(([k, [t]]) => `<label><input type="checkbox" id="show-${k}" data-show="${k}"${shown[k] ? ' checked' : ''}> ${t}</label>`).join('')}</div>`;
+    $('share').innerHTML = `<div class="poster"><p class="nm">December</p><p class="lead"><b>${txt(lead, saved[lead])}</b><span>${u}<br>${n}</span></p><p class="since">${d} ${u} since ${DATES[0]}</p>${graph(lead, 300, 110)}<div class="rest">${on.filter(k => k !== lead).map(k => `<span><b>${txt(k, saved[k])}</b> ${TESTS[k][1]}<br>${TESTS[k][0]}</span>`).join('')}</div><p class="yours">Your logo here</p></div><div class="flip"><p>Pick what shows</p>${Object.entries(TESTS).map(([k, [t]]) => `<label><input type="checkbox" id="show-${k}" data-show="${k}"${shown[k] ? ' checked' : ''}> ${t}</label>`).join('')}</div>`;
   };
-  const go = s => { $('stage').dataset.on = s; for (const b of $('step').children) b.setAttribute('aria-pressed', b.dataset.s === s); };
-  $('step').onclick = e => { const s = e.target.closest('button')?.dataset.s; if (s) go(s); };
+  
+  // ---------- who's improving: pick up to three tests ----------
+  const ALL = ['Exit velo', 'Throwing', 'Broad jump', 'Shuttle', 'Grounders'], UNIT = ['mph', 'mph', 'in', 'sec', 'of 10']; let picked = [0, 1, 2];
+  const TEAM = [ // name, then each test now and its change. A change is written as better (+), worse (-) or 0.
+    ['Avery', [49, -1], [50, 3], [60, 6], [5.61, .12], [6, 2]], ['Brooks', [60, 1], [55, 0], [70, 6], [5.2, .2], [10, 4]], ['Carter', [52, 3], [44, 2], [49, -2], [5.88, 0], [7, 1]],
+    ['Dani', [63, 2], [58, 2], [74, 4], [5.05, .18], [8, 2]], ['Eli', [57, 2], [52, 1], [66, 6], [5.4, -.06], [9, 3]], ['Harper', [49, 0], [45, 3], [56, 5], [5.7, .15], [10, 5]],
+  ];
+  const group = () => { $('group').innerHTML = `<h3>Week 8</h3><p>Pick up to three tests.</p><div class="chips">${ALL.map((n, i) => `<button data-test="${i}" aria-pressed="${picked.includes(i)}">${n}</button>`).join('')}</div><table><thead><tr><th>Athlete</th>${picked.map(i => `<th>${ALL[i]}<small>${UNIT[i]}</small></th>`).join('')}</tr></thead><tbody>${TEAM.map(([n, ...v]) => `<tr><td>${n}</td>${picked.map(i => { const [x, d] = v[i], up = i === 3 ? x.toFixed(2) : x, by = Math.abs(d); return `<td><b>${up}</b><i class="${d > 0 ? 'up' : d < 0 ? 'down' : 'same'}">${d > 0 ? (i === 3 ? 'Faster' : 'Up') : d < 0 ? (i === 3 ? 'Slower' : 'Down') : 'Same'}${by ? ' ' + (i === 3 ? by.toFixed(2) : by) : ''}</i></td>`; }).join('')}</tr>`).join('')}</tbody></table>`; };
+  $('group').onclick = e => {
+    const b = e.target.closest('[data-test]'); if (!b) return; const i = +b.dataset.test;
+    if (picked.includes(i)) { if (picked.length > 1) picked = picked.filter(x => x !== i); } else picked = [...picked.slice(-2), i];
+    group(); $('group').querySelector(`[data-test="${i}"]`).focus({ preventScroll: true });
+  };
+
+  // ---------- rough notes to a finished email ----------
+  let mailAt = 0;
+  const mail = () => {
+    $('mail').innerHTML = [
+      '<h3>Your rough notes</h3><div class="paper"><p>welcome everyone!!</p><p>8 wks hitting + training</p><p>test wk 1, 4, 8</p><p>bring water + glove</p></div><button class="btn" data-go="1">Make the email</button>',
+      '<h3>Ready for you</h3><div class="letter"><p class="yours">Your logo here</p><h4>Welcome to the program</h4><p>Eight weeks of hitting and training start soon. We test in weeks 1, 4 and 8, so you can see the growth.</p><p><b>Bring:</b> water and a glove.</p></div><button class="btn" data-go="2">Approve it</button>',
+      `<h3>Sent to 30 families</h3><div class="homes" aria-hidden="true">${'<i></i>'.repeat(30)}</div><p>Nothing goes out until you approve it.</p><button class="btn" data-go="0">Start over</button>`,
+    ][mailAt];
+  };
+  $('mail').onclick = e => { const b = e.target.closest('[data-go]'); if (b) { mailAt = +b.dataset.go; mail(); $('mail').querySelector('.btn').focus({ preventScroll: true }); } };
+
+  $('back').innerHTML = `<h3>Remember this one?</h3>${clip('homer', 'A real highlight reel: Matthew Nieves hits a home run, with the ball traced')}<h4>Good camps to do next</h4><ul><li>Winter hitting<span>Jan</span></li><li>Glove work clinic<span>Feb</span></li><li>Spring break camp<span>Mar</span></li></ul>`; watchClips($('back'));
+
+  // ---------- the tour ----------
+  const STEPS = [['group', 'You pick what gets measured', "See who's improving and who needs help."], ['coach', 'Coaches tap it in', 'No messy handwriting to type up later.'], ['family', 'Every family gets a private page', 'Their video, their numbers and what to do at home.'], ['share', 'They share it with your logo', 'Parents choose what gets shared. Friends ask where they train.'], ['mail', 'You send notes, we make the email', 'You approve it before it goes out.'], ['back', 'Bring them back next season', 'A clip from last camp, and what to sign up for next.']];
+  let at = 0;
+  $('steps').innerHTML = STEPS.map(([k, t, d]) => `<li><button data-s="${k}"><b>${t}</b><span>${d}</span></button></li>`).join('');
+  const go = s => {
+    at = STEPS.findIndex(x => x[0] === s); $('stage').dataset.on = s;
+    for (const p of $('stage').children) p.hidden = p.id !== s;
+    for (const b of $('steps').querySelectorAll('button')) b.setAttribute('aria-current', b.dataset.s === s ? 'step' : 'false');
+    $('say-step').innerHTML = `<h3>${STEPS[at][1]}</h3><p>${STEPS[at][2]}</p>`; $('where').textContent = `${at + 1} of ${STEPS.length}`; $('prev').disabled = at === 0; $('next').textContent = at === STEPS.length - 1 ? 'Start over' : 'Next';
+  };
+  $('steps').onclick = e => { const s = e.target.closest('button')?.dataset.s; if (s) go(s); };
+  const move = by => { go(STEPS[(at + by + STEPS.length) % STEPS.length][0]); if ($('say-step').getBoundingClientRect().top < 70) $('say-step').scrollIntoView({ block: 'start' }); };
+  $('prev').onclick = () => move(-1); $('next').onclick = () => move(1);
+  $('get-facility').onclick = () => { const q = $('message'); if (!q.value.trim()) q.value = "I'd like to see this set up for our facility."; };
   $('coach').onclick = e => {
     const b = e.target.closest('button'); if (!b) return;
     if (b.id === 'save') { Object.assign(saved, now); note = $('note').value.trim() || JAMIE; $('note').value = note; family(); share(); go('family'); return; }
@@ -34,5 +74,5 @@
   };
   $('family').onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.id === 'to-share') { share(); go('share'); return; } if (!b.dataset.pick) return; pick = b.dataset.pick; tests(); share(); $('family').querySelector(`[data-pick=${pick}]`).focus({ preventScroll: true }); };
   $('share').onchange = e => { const k = e.target.dataset.show; shown[k] = e.target.checked; if (!Object.values(shown).some(Boolean)) shown[k] = true; share(); $(`show-${k}`).focus({ preventScroll: true }); };
-  coach(); family(); share();
+  group(); coach(); family(); share(); mail(); go('group');
 }

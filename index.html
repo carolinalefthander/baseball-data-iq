@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Baseball Data IQ</title>
-<meta name="description" content="Tryout reports, camp and training reports, and batting orders for travel baseball. Try a sample report and build your own lineup.">
+<meta name="description" content="Technology for baseball facilities, camps and lessons: testing, private family pages, sharing and emails. Try it, and build a lineup.">
 <meta property="og:title" content="Baseball Data IQ">
-<meta property="og:description" content="Tryout reports, camp and training reports, and batting orders for travel baseball.">
+<meta property="og:description" content="Technology for baseball facilities, camps and lessons.">
 <meta property="og:image" content="https://baseballdataiq.com/assets/share.png">
 <meta property="og:url" content="https://baseballdataiq.com/">
 <meta name="twitter:card" content="summary_large_image">
@@ -18,7 +18,7 @@
 <header>
   <a href="#hero" aria-label="Baseball Data IQ home"><img src="assets/logo.png" alt="Baseball Data IQ" width="113" height="42"></a>
   <nav id="nav">
-    <a href="#deliverables">Team reports</a><a href="#demo">Lineup</a><a href="#facilities">For coaches</a><a href="#news">News</a><a href="https://baseballreeliq.com">Baseball Reel IQ</a>
+    <a href="#facilities">For facilities</a><a href="#demo">Lineup</a><a href="#news">News</a><a href="https://baseballreeliq.com">Baseball Reel IQ</a>
   </nav>
   <a class="btn" href="#contact">Ask a question</a>
   <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
@@ -29,7 +29,7 @@
   <div class="say">
     <h1>The numbers don't play favorites</h1>
     <p>See what they worked on, how they measured, and what to work on next.</p>
-    <p class="go"><a class="btn" href="#deliverables">Team reports</a><a class="btn line" href="#demo">Build a lineup</a></p>
+    <p class="go"><a class="btn" href="#facilities">For facilities</a><a class="btn line" href="#demo">Build a lineup</a></p>
   </div>
   <figure id="map">
     <canvas id="field" role="img" aria-label="Ballpark showing where a sample hitter's 75 balls in play went during one season: 25 singles, 9 doubles, 3 triples and 38 outs"></canvas>
@@ -41,12 +41,19 @@
   </figure>
 </section>
 
-<section id="deliverables">
-  <div class="top"><h2>Team reports for coaches</h2><p>Pick the team. Then show every player what to work on.</p></div>
-  <div class="pick" id="which" role="group" aria-label="Choose a report"></div>
-  <article id="report"></article>
-  <p class="get"><a class="btn" id="get" href="#contact"></a></p>
-  <p class="fine">Names and numbers are made up.</p>
+<section id="facilities">
+  <div class="top"><h2>A new way to run lessons, camps and programs</h2><p>You run the program. We run the technology.</p></div>
+  <div id="tour">
+    <ol id="steps"></ol>
+    <div id="screen">
+      <div id="say-step" aria-live="polite"></div>
+      <div id="stage"><div class="phone" id="group"></div><div class="phone" id="coach"></div><div class="phone" id="family"></div><div id="share"></div><div class="phone" id="mail"></div><div class="phone" id="back"></div></div>
+      <div class="move"><button id="prev">Back</button><span id="where"></span><button id="next">Next</button></div>
+    </div>
+  </div>
+  <div class="less"><h3>Less busywork</h3><dl><div><dt>Your sign-ups</dt><dd>Rosters and trip details</dd></div><div><dt>Your rough notes</dt><dd>Finished emails</dd></div><div><dt>Your clips</dt><dd>Reels and family pages</dd></div></dl></div>
+  <p class="get"><a class="btn" id="get-facility" href="#contact">Get a demo for your facility</a></p>
+  <p class="fine">Any sport, any camp. We set it up your way. Sample screens: real videos, made-up numbers.</p>
 </section>
 
 <section id="ask">
@@ -71,15 +78,6 @@
   </div>
 </section>
 
-<section id="facilities">
-  <div class="top"><h2>A progress report with a person behind it</h2><p>Change the note or a number, then save.</p></div>
-  <div class="pick" id="step" role="group" aria-label="Screen"><button data-s="coach" aria-pressed="true">Coach</button><button data-s="family" aria-pressed="false">Family</button><button data-s="share" aria-pressed="false">Share</button></div>
-  <div id="stage" data-on="coach">
-    <div class="phone" id="coach"></div><div class="phone" id="family"></div><div id="share"></div>
-  </div>
-  <p class="fine">Real swing and real feedback. The test numbers are made up.</p>
-</section>
-
 <section id="news">
   <div class="top"><h2>News</h2></div>
   <div id="features"></div>
@@ -87,9 +85,9 @@
 </section>
 
 <section id="services">
-  <div class="top"><h2>What we do</h2><p>We work from the tests, grades and video you share.</p></div>
+  <div class="top"><h2>What we do</h2><p>We work from the tests and video you share.</p></div>
   <div class="rows">
-    <div><h3>Tryout report</h3><p>Graded with the names off.</p></div>
+    <div><h3>Facilities and camps</h3><p>Testing, family pages, sharing and emails.</p></div>
     <div><h3>Camp and training reports</h3><p>How they measured, and what to work on next.</p></div>
     <div><h3>Lineups and pitching plans</h3><p>More runs, healthy arms.</p></div>
     <div><h3>Custom work</h3><p><a href="#contact">Ask us anything</a></p></div>
@@ -126,7 +124,6 @@
 <script src="sample.js"></script>
 <script src="season.js"></script>
 <script src="hitmap.js"></script>
-<script src="report.js"></script>
 <script src="lineup.js"></script>
 <script src="facility.js"></script>
 <script src="site.js"></script>
