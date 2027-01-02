@@ -18,9 +18,9 @@
 <header>
   <a href="#hero" aria-label="Baseball Data IQ home"><img src="assets/logo.png" alt="Baseball Data IQ" width="113" height="42"></a>
   <nav id="nav">
-    <a href="#deliverables">Reports</a><a href="#demo">Lineup</a><a href="#facilities">For coaches</a><a href="#services">Services</a><a href="#news">News</a><a href="https://baseballreeliq.com">Baseball Reel IQ</a>
+    <a href="#deliverables">Reports</a><a href="#demo">Lineup</a><a href="#facilities">For coaches</a><a href="#news">News</a><a href="https://baseballreeliq.com">Baseball Reel IQ</a>
   </nav>
-  <a class="btn" href="#ask">Ask a question</a>
+  <a class="btn" href="#contact">Ask a question</a>
   <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
 </header>
 
@@ -28,7 +28,7 @@
 <section id="hero">
   <div class="say">
     <h1>The numbers don't play favorites</h1>
-    <p>We turn a season of stats into a clear answer: who should hit where, who made the team, and what a player should work on next.</p>
+    <p>We turn stats and video into clear answers.</p>
     <p class="go"><a class="btn" href="#deliverables">See a sample</a><a class="btn line" href="#demo">Build a lineup</a></p>
   </div>
   <figure id="map">
@@ -37,26 +37,25 @@
     <div class="tools"><button id="replay">Replay</button><button id="view">From above</button></div>
     <div id="kinds" role="group" aria-label="Show"></div>
     <div id="ball" aria-live="polite"></div>
-    <figcaption>One sample 11U hitter's season. Ball paths, exit speeds and distances are made up for this demo. In a real report they are estimates.</figcaption>
+    <figcaption>Made-up sample season.</figcaption>
   </figure>
 </section>
 
 <section id="ask">
-  <div class="two">
-    <div><h2>Have a question? Ask us.</h2><p>Every player and team is different, so we take on custom work. Send us your stats or video and tell us what you want to know. We'll do our best to answer it.</p></div>
-    <form id="ask-form"><label for="question">Your question</label><textarea id="question" rows="3" placeholder="Type it the way you'd say it"></textarea><div id="ideas"><button type="button">Who should bat leadoff?</button><button type="button">Is my player's swing getting better?</button><button type="button">How should we line up our pitchers this weekend?</button></div><button class="btn">Ask us</button></form>
-  </div>
+  <h2>Have a question? Ask us.</h2>
+  <p>Custom work is what we do. We'll do our best to answer it.</p>
+  <a class="btn" href="#contact">Ask a question</a>
 </section>
 
 <section id="deliverables">
-  <div class="top"><h2>Tap through a report</h2><p>This is what lands in your inbox. Pick one, then tap around.</p></div>
+  <div class="top"><h2>Tap through a report</h2></div>
   <div class="pick" id="which" role="group" aria-label="Choose a report"></div>
   <article id="report"></article>
-  <p class="fine">Sample reports. Every name and number is made up.</p>
+  <p class="fine">Names and numbers are made up.</p>
 </section>
 
 <section id="demo">
-  <div class="top"><h2>Can you beat our batting order?</h2><p>Nine hitters from the sample team. Drag them into the order you'd use and watch the runs change.</p></div>
+  <div class="top"><h2>Can you beat our batting order?</h2><p>Drag the hitters. Watch the runs change.</p></div>
   <div class="card">
     <ol id="order"></ol>
     <aside>
@@ -66,22 +65,18 @@
       <button class="btn" id="best" data-mode="data">Show the best order</button>
       <button class="btn line" id="reset">Start over</button>
       <label class="own"><input type="checkbox" id="own"> Use my own players</label>
-      <p class="fine">Estimates for a 6-inning game with no run limit, counting only how often each hitter gets on base and how hard they hit. The players and their numbers are made up, and their season is 32 games. Our real lineup work also weighs speed, strikeouts and who protects whom.</p>
+      <p class="fine">Estimates from on-base and slugging. Made-up players.</p>
     </aside>
   </div>
 </section>
 
 <section id="facilities">
-  <div class="top"><h2>Coaches type it once. Families see it grow.</h2><p>Run lessons, camps and programs from your phone. You pick what gets measured and when. Try it: change a number and save.</p></div>
+  <div class="top"><h2>A progress report with a person behind it</h2><p>Change the note or a number, then save.</p></div>
   <div class="pick" id="step" role="group" aria-label="Screen"><button data-s="coach" aria-pressed="true">Coach</button><button data-s="family" aria-pressed="false">Family</button><button data-s="share" aria-pressed="false">Share</button></div>
   <div id="stage" data-on="coach">
     <div class="phone" id="coach"></div><div class="phone" id="family"></div><div id="share"></div>
   </div>
-  <p class="fine">Sam is a made-up athlete.</p>
-  <div class="two gets">
-    <div><h3>For coaches and facilities</h3><ul><li>Type numbers in on a phone during the session. No handwriting to copy later.</li><li>Growth is worked out for you.</li><li>Nothing reaches a family until you approve it.</li><li>You talk to your families. We run the technology.</li></ul></div>
-    <div><h3>For athletes and families</h3><ul><li>A private page behind a password, just for your player.</li><li>Every number with its test date, plus the coach's tip and drills for home.</li><li>A picture of the numbers, or a short clip, ready to post or text.</li></ul></div>
-  </div>
+  <p class="fine">Real swing and real feedback. The test numbers are made up.</p>
 </section>
 
 <section id="news">
@@ -91,72 +86,37 @@
 </section>
 
 <section id="margin">
-  <div class="top"><h2>A few runs a season is the honest number</h2><p>A better batting order is worth a handful of runs. Many bracket weekends turn on one. Picking the wrong players costs several times more, and it's the decision most swayed by who a coach already knows. That's the one worth doing blind.</p></div>
-  <div class="two">
-    <div>
-      <div class="pick" id="blind" role="group" aria-label="Tryout list"><button data-at="0" aria-pressed="true">Coach's list</button><button data-at="1" aria-pressed="false">Names covered</button><button data-at="2" aria-pressed="false">Graded blind</button></div>
-      <ul id="ladder"></ul>
-      <p class="fine" id="blind-say" aria-live="polite"></p>
-    </div>
-    <dl>
-      <dt>At the tryout</dt><dd>Evaluators see the last name, the shirt and last year's team before the first swing. We cover the names until the grading is done.</dd>
-      <dt>On the lineup card</dt><dd>The fastest kid leads off and the biggest bats fourth out of habit, often burying the player who gets on base the most.</dd>
-      <dt>In the recruiting pitch</dt><dd>A highlight reel shows a player at their best. A full season shows a hundred at-bats, the walks and who they faced.</dd>
-      <dt>After the roster posts</dt><dd>Everyone has a theory by Monday. An audit reruns the decision on the numbers that existed that day. Sometimes it shows the coach got it right.</dd>
-    </dl>
-  </div>
+  <div class="top"><h2>Tryouts without the names</h2><p>We cover the names until the grading is done.</p></div>
+  <div class="pick" id="blind" role="group" aria-label="Tryout list"><button data-at="0" aria-pressed="true">Coach's list</button><button data-at="1" aria-pressed="false">Covered</button><button data-at="2" aria-pressed="false">Graded</button></div>
+  <ul id="ladder"></ul>
+  <p class="fine" id="blind-say" aria-live="polite"></p>
 </section>
 
 <section id="services">
-  <div class="top"><h2>What we do</h2></div>
+  <div class="top"><h2>What we do</h2><p>We work from the stats and video you share.</p></div>
   <div class="rows">
-    <div><h3>Player reports</h3><p>Hitting, pitching and fielding over a full season, with the sample size behind every number and a ranked list of what to work on next. We compare a player with their own team, or with a group whose numbers you give us.</p></div>
-    <div><h3>Lineups and pitching plans</h3><p>Batting orders built to score more runs, and pitching rotations built around arm health first.</p></div>
-    <div><h3>End-of-season team reports</h3><p>Every qualifying player ranked, with written reasons where the numbers and the eye test disagree. A coach can hand it to a parent.</p></div>
-    <div><h3>Blind tryout audits</h3><p>Names stay off the sheet until the grading is done. Ask us for a sample.</p></div>
-    <div><h3>Custom work</h3><p>Have a question that isn't on this list? <a href="#ask">Ask us</a> and we'll do our best to answer it.</p></div>
-  </div>
-</section>
-
-<section id="confidence">
-  <div class="two">
-    <div>
-      <h2>How we rate a player</h2>
-      <div class="weights"><div style="flex:45"><b>45%</b>Hitting</div><div style="flex:35"><b>35%</b>Pitching</div><div style="flex:20"><b>20%</b>Fielding</div></div>
-      <p>That's our standard mix. If your question calls for a different one, we put the change in writing before work begins. Players who don't pitch aren't marked down for it.</p>
-      <p>Age matters too. A number means something different at 10U than at 14U, so we read every number with the player's age and team in mind.</p>
-    </div>
-    <div>
-      <h2>Where the numbers come from</h2>
-      <p>From you. We work with the stats and video that families, coaches and teams share with us, plus what we measure from those clips. Measurements from video are estimates, and we label them that way.</p>
-      <h2 style="margin-top:36px">How much is enough</h2>
-      <ul class="depth">
-        <li><b>Full season</b><span>About 100 at-bats</span><i style="--w:100%"></i><em>High confidence. Shows real talent level and how a player is growing.</em></li>
-        <li><b>Long weekend</b><span>About 12 at-bats or 6 innings</span><i style="--w:50%"></i><em>Moderate. Shows approach and command of the strike zone.</em></li>
-        <li><b>One game</b><span>2 to 4 at-bats or 3 to 6 innings</span><i style="--w:18%"></i><em>Early. We watch the mechanics and draw no conclusions.</em></li>
-      </ul>
-    </div>
+    <div><h3>Player reports</h3><p>What to work on next.</p></div>
+    <div><h3>Lineups and pitching plans</h3><p>More runs, healthy arms.</p></div>
+    <div><h3>Team reports</h3><p>Every player, ready to hand to parents.</p></div>
+    <div><h3>Blind tryout audits</h3><p>Graded with the names off.</p></div>
+    <div><h3>Custom work</h3><p><a href="#contact">Ask us anything</a></p></div>
   </div>
 </section>
 
 <section id="reel">
-  <img src="assets/reel.jpg" alt="A Baseball Reel IQ highlight video with the ball's path traced and its estimated speed and distance" width="720" height="900" loading="lazy">
+  <div id="band-clip"></div>
   <div><h2>See the swing behind the numbers</h2>
-  <p>Our other half, Baseball Reel IQ, turns your game clips into highlight reels, and former pro Jamie Hemingway breaks down your player's swing on video.</p>
+  <p>Highlight reels, and swing help from former pro Jamie Hemingway.</p>
   <a class="btn" href="https://baseballreeliq.com">Visit Baseball Reel IQ</a></div>
 </section>
 
 <section id="contact">
   <div class="two">
-    <div><h2>Tell us what you want to know</h2><p>We'll do our best to answer it, and we'll tell you up front if we don't think we can.</p><p>Or write to <a href="mailto:info@carolinalefthander.com">info@carolinalefthander.com</a></p></div>
+    <div><h2>What do you want to know?</h2><p><a href="mailto:info@carolinalefthander.com">info@carolinalefthander.com</a></p></div>
     <form id="contact-form">
-      <label>First name<input id="first" name="first_name" autocomplete="given-name" required></label>
-      <label>Last name<input id="last" name="last_name" autocomplete="family-name" required></label>
+      <label class="all">Your question<textarea id="message" name="message" rows="3" required></textarea></label>
+      <label>Name<input id="first" name="first_name" autocomplete="name" required></label>
       <label>Email<input id="email" name="email" type="email" autocomplete="email" required></label>
-      <label>Phone (optional)<input id="phone" name="phone" type="tel" autocomplete="tel"></label>
-      <label>Team or organization (optional)<input id="org" name="organization" autocomplete="organization"></label>
-      <label>I'm a<select id="role" name="role" required><option value="">Choose one</option><option>Parent</option><option>Head coach</option><option>Club director</option><option>Other</option></select></label>
-      <label class="all">What are you trying to find out? (optional)<textarea id="message" name="message" rows="4"></textarea></label>
       <button class="btn">Send</button><p id="contact-status" role="status"></p>
     </form>
   </div>
@@ -168,6 +128,7 @@
   <p><a href="https://baseballreeliq.com">Baseball Reel IQ</a><a href="https://www.instagram.com/baseballreeliq/">@baseballreeliq</a><a href="https://carolinalefthander.com">Carolina Lefthander</a><a href="mailto:info@carolinalefthander.com">info@carolinalefthander.com</a></p>
   <p class="fine">© 2027 Carolina Lefthander LLC. We count visits to this site. No names, and nothing you type.</p>
 </footer>
+<script src="media.js"></script>
 <script src="sample.js"></script>
 <script src="season.js"></script>
 <script src="hitmap.js"></script>

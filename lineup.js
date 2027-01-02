@@ -49,7 +49,7 @@
   const score = () => {
     const now = game(order), top = Math.max(best[1], now), gap = (top - now) * GAMES;
     $('rpg').textContent = now.toFixed(1); $('meter').firstElementChild.style.width = Math.max(3, Math.min(100, (now - worst) / (top - worst || 1) * 100)) + '%';
-    $('verdict').textContent = gap < .15 ? "That's the best order this calculator can find." : `About ${gap.toFixed(1)} runs a season short of the best order.`;
+    $('verdict').textContent = gap < .15 ? "That's the best order." : `About ${gap.toFixed(1)} runs a season short of the best.`;
   };
   const draw = () => {
     const was = new Map([...ol.querySelectorAll('li[data-id]')].map(l => [l.dataset.id, l.getBoundingClientRect().top]));

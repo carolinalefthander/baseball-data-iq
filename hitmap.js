@@ -100,10 +100,10 @@
   // ---------- controls ----------
   const say = () => {
     const b = picked;
-    if (b) { $('ball').textContent = `${NAMES[b.k]}, at-bat ${b.i + 1}. Est. ${b.ev} mph off the bat, ` + (b.la < 6 ? 'on the ground.' : `landed est. ${b.d} ft from home.`); return; }
+    if (b) { $('ball').textContent = `${NAMES[b.k]}: est. ${b.ev} mph` + (b.la < 6 ? ', on the ground' : `, est. ${b.d} ft`); return; }
     const list = balls.filter(on), pct = f => Math.round(list.filter(f).length / list.length * 100);
     const left = pct(b => b.a < -15), right = pct(b => b.a > 15);
-    $('ball').textContent = list.length < 5 ? 'Tap a ball to see how it was hit.' : `${left}% to left, ${100 - left - right}% up the middle, ${right}% to right. Tap a ball for details.`;
+    $('ball').textContent = list.length < 5 ? 'Tap a ball.' : `Left ${left}%, middle ${100 - left - right}%, right ${right}%. Tap a ball.`;
   };
   $('kinds').innerHTML = ORDER.map(k => [k, ...KINDS[k]]).map(([k, n, c]) => `<button data-k="${k}" aria-pressed="${k === 'all'}">${k === 'all' ? '' : `<i style="--c:${c}"></i>`}${n} ${balls.filter(b => b.k !== 'k' && (k === 'all' || b.k === k)).length}</button>`).join('');
   $('kinds').onclick = e => {
