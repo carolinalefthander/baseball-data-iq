@@ -44,6 +44,8 @@
     $('blind-say').textContent = SAY[at];
   };
 
+  // Set aside for now, because in practice they'd start from a team's season stats. Take a name out of HOLD to show that report again.
+  const HOLD = ['team', 'player'];
   const REPORTS = {
     team: { tab: 'End of season', get: 'Get one for your team', ask: "I'd like an end of season report for my team.", name: 'Sample team, 11U', about: `Nine regulars, ${SAMPLE.GAMES} games.`, tabs: {
       Rankings: table,
@@ -74,10 +76,10 @@
         ['Throw harder across the diamond', '54 mph from short, a little above the middle of the group.', 'Footwork toward the target, so the legs help the throw.']]) } },
   };
 
-  let which = 'team', tab = 'Rankings', filled = '';
+  let which = 'tryout', tab = 'Rankings', filled = '';
   const show = () => {
     const r = REPORTS[which];
-    $('which').innerHTML = Object.entries(REPORTS).map(([k, v]) => `<button data-which="${k}" aria-pressed="${k === which}">${v.tab}</button>`).join('');
+    $('which').innerHTML = Object.entries(REPORTS).filter(([k]) => !HOLD.includes(k)).map(([k, v]) => `<button data-which="${k}" aria-pressed="${k === which}">${v.tab}</button>`).join('');
     $('report').innerHTML = `<div class="who"><h3>${r.name}</h3><p>${r.about}</p></div><div class="tabs" role="tablist">${Object.keys(r.tabs).map(t => `<button role="tab" data-tab="${t}" aria-selected="${t === tab}">${t}</button>`).join('')}</div><div class="pane" role="tabpanel" aria-label="${tab}">${r.tabs[tab]()}</div>`;
     watchClips($('report')); blind(0); $('get').textContent = r.get;
   };
