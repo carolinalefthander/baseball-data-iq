@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Baseball Data IQ</title>
-<meta name="description" content="Player reports, batting orders and blind tryout audits for travel baseball. Try a sample report and build your own lineup.">
+<meta name="description" content="Team reports, tryout reports, player reports and batting orders for travel baseball. Try a sample report and build your own lineup.">
 <meta property="og:title" content="Baseball Data IQ">
-<meta property="og:description" content="Player reports, batting orders and blind tryout audits for travel baseball.">
+<meta property="og:description" content="Team reports, tryout reports, player reports and batting orders for travel baseball.">
 <meta property="og:image" content="https://baseballdataiq.com/assets/share.png">
 <meta property="og:url" content="https://baseballdataiq.com/">
 <meta name="twitter:card" content="summary_large_image">
@@ -18,7 +18,7 @@
 <header>
   <a href="#hero" aria-label="Baseball Data IQ home"><img src="assets/logo.png" alt="Baseball Data IQ" width="113" height="42"></a>
   <nav id="nav">
-    <a href="#deliverables">Reports</a><a href="#demo">Lineup</a><a href="#facilities">For coaches</a><a href="#news">News</a><a href="https://baseballreeliq.com">Baseball Reel IQ</a>
+    <a href="#deliverables">Team reports</a><a href="#demo">Lineup</a><a href="#facilities">For coaches</a><a href="#news">News</a><a href="https://baseballreeliq.com">Baseball Reel IQ</a>
   </nav>
   <a class="btn" href="#contact">Ask a question</a>
   <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
@@ -29,7 +29,7 @@
   <div class="say">
     <h1>The numbers don't play favorites</h1>
     <p>We turn stats and video into clear answers.</p>
-    <p class="go"><a class="btn" href="#deliverables">See a sample</a><a class="btn line" href="#demo">Build a lineup</a></p>
+    <p class="go"><a class="btn" href="#deliverables">Team reports</a><a class="btn line" href="#demo">Build a lineup</a></p>
   </div>
   <figure id="map">
     <canvas id="field" role="img" aria-label="Ballpark showing where a sample hitter's 75 balls in play went during one season: 25 singles, 9 doubles, 3 triples and 38 outs"></canvas>
@@ -41,17 +41,18 @@
   </figure>
 </section>
 
+<section id="deliverables">
+  <div class="top"><h2>Team reports for coaches</h2><p>Close out the season. Pick the next team.</p></div>
+  <div class="pick" id="which" role="group" aria-label="Choose a report"></div>
+  <article id="report"></article>
+  <p class="get"><a class="btn" id="get" href="#contact"></a></p>
+  <p class="fine">Names and numbers are made up.</p>
+</section>
+
 <section id="ask">
   <h2>Have a question? Ask us.</h2>
   <p>Custom work is what we do. We'll do our best to answer it.</p>
   <a class="btn" href="#contact">Ask a question</a>
-</section>
-
-<section id="deliverables">
-  <div class="top"><h2>Tap through a report</h2></div>
-  <div class="pick" id="which" role="group" aria-label="Choose a report"></div>
-  <article id="report"></article>
-  <p class="fine">Names and numbers are made up.</p>
 </section>
 
 <section id="demo">
@@ -85,20 +86,13 @@
   <div class="rows" id="stories"></div>
 </section>
 
-<section id="margin">
-  <div class="top"><h2>Tryouts without the names</h2><p>We cover the names until the grading is done.</p></div>
-  <div class="pick" id="blind" role="group" aria-label="Tryout list"><button data-at="0" aria-pressed="true">Coach's list</button><button data-at="1" aria-pressed="false">Covered</button><button data-at="2" aria-pressed="false">Graded</button></div>
-  <ul id="ladder"></ul>
-  <p class="fine" id="blind-say" aria-live="polite"></p>
-</section>
-
 <section id="services">
   <div class="top"><h2>What we do</h2><p>We work from the stats and video you share.</p></div>
   <div class="rows">
+    <div><h3>End of season team report</h3><p>Who grew, and what to fix before spring.</p></div>
+    <div><h3>Tryout report</h3><p>Graded with the names off.</p></div>
     <div><h3>Player reports</h3><p>What to work on next.</p></div>
     <div><h3>Lineups and pitching plans</h3><p>More runs, healthy arms.</p></div>
-    <div><h3>Team reports</h3><p>Every player, ready to hand to parents.</p></div>
-    <div><h3>Blind tryout audits</h3><p>Graded with the names off.</p></div>
     <div><h3>Custom work</h3><p><a href="#contact">Ask us anything</a></p></div>
   </div>
 </section>

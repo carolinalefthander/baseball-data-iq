@@ -1,4 +1,4 @@
-// Menu, news, the blind tryout list and the contact form.
+// Menu, news and the contact form.
 {
   // Where the contact form sends. Paste the web app link from form/contact-form.gs here.
   // While it is empty, the form opens an email to CONTACT_EMAIL instead.
@@ -34,27 +34,13 @@
 
   $('band-clip').innerHTML = clip('double', 'A real highlight reel: Matthew Nieves hits a double, with the ball traced'); watchClips($('band-clip'));
 
-  // ---------- blind tryout list ----------
-  const LIST = [['M. Braswell', 71.2, 3], ['C. Alvarez', 58.4, 5], ['D. Kirkland', 44.1, 7], ['R. Boone', 66.9, 4], ['J. Whitfield', 82.8, 1], ['T. Sedgwick', 51.3, 6], ['A. Coulter', 74.5, 2], ['P. Nash', 39.7, 8]]; // name, hitting rating, place once graded
-  const SAY = ['Before any grading.', 'Same players, no names.', 'Whitfield goes from fifth to first.'];
-  const ladder = $('ladder');
-  ladder.innerHTML = LIST.map(([n, r]) => `<li><b></b><span>${n}</span><em>${r.toFixed(1)}</em></li>`).join('');
-  const blind = at => {
-    ladder.classList.toggle('hide', at === 1);
-    LIST.forEach(([, , graded], i) => { const li = ladder.children[i], place = at === 2 ? graded : i + 1; li.style.transform = `translateY(${(place - 1) * 47}px)`; li.firstElementChild.textContent = place; li.lastElementChild.style.visibility = at === 2 ? '' : 'hidden'; li.classList.toggle('win', at === 2 && place === 1); });
-    for (const b of $('blind').children) b.setAttribute('aria-pressed', +b.dataset.at === at);
-    $('blind-say').textContent = `${SAY[at]} Made-up sample.`;
-  };
-  $('blind').onclick = e => { const b = e.target.closest('button'); if (b) blind(+b.dataset.at); };
-  blind(0);
-
   // ---------- contact form ----------
   const form = $('contact-form'), status = $('contact-status');
   form.onsubmit = async e => {
     e.preventDefault();
     const f = Object.fromEntries(new FormData(form));
     if (!FORM_URL) {
-const text = `${f.message}\n\n${f.first_name}\n${f.email}`;
+      const text = `${f.message}\n\n${f.first_name}\n${f.email}`;
       location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('Question for Baseball Data IQ')}&body=${encodeURIComponent(text)}`;
       status.textContent = `Your email app should open with your message ready to send. If it doesn't, write to ${CONTACT_EMAIL}.`;
       return;
