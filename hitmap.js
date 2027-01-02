@@ -1,4 +1,4 @@
-// The hit map at the top of the page. Draws a small ballpark in 3D on a canvas and replays SEASON (season.js).
+// The spray chart. Draws a small ballpark in 3D on a canvas and replays SEASON (season.js).
 {
   const FENCE = 200, BASE = 70, WALL = 7; // feet, an 11U field
   const ORDER = ['all', '1', '2', '3', 'o'];
@@ -128,7 +128,7 @@
   });
 
   const size = () => {
-    const q = Math.min(2, devicePixelRatio || 1); W = cv.clientWidth; H = cv.clientHeight; cv.width = W * q; cv.height = H * q; g.setTransform(q, 0, 0, q, 0, 0); low = W / H > 1.2 ? 30 : 46; fit(); draw();
+    const q = Math.min(2, devicePixelRatio || 1); W = cv.clientWidth; H = cv.clientHeight; if (!W) return; cv.width = W * q; cv.height = H * q; g.setTransform(q, 0, 0, q, 0, 0); low = W / H > 1.2 ? 30 : 46; fit(); draw();
   };
   const watchSize = new ResizeObserver(size); watchSize.observe(cv);
   const watchView = new IntersectionObserver(([e]) => { seen = e.isIntersecting; if (seen && clock < END + 800) wake(); }); watchView.observe(cv);

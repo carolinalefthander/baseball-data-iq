@@ -150,3 +150,18 @@ footer .parent{display:block;font-size:19px;font-weight:650;line-height:1.35}foo
 .less{margin-top:44px!important}.less h3{font-size:24px;margin-bottom:12px}.less dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.less dl div{border-top:2px solid var(--navy);padding-top:12px}.less dd{font-size:23px;font-weight:800;line-height:1.15}
 @media(max-width:900px){#tour{display:block;max-width:440px;margin-inline:0}#steps{display:none}#say-step{display:block;scroll-margin-top:80px;min-height:92px;margin-bottom:10px}#say-step h3{font-size:25px;font-weight:800}#say-step p{margin-top:4px;line-height:1.35}.less dl{grid-template-columns:minmax(0,1fr);gap:0}.less dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:12px;align-items:baseline;padding:12px 0;border-top-width:1px}.less dd{font-size:18px}}
 #facilities .less dt{font-weight:500}#facilities .less dd{color:var(--navy)}#facilities>.fine{margin-top:14px}@media(max-width:900px){#say-step{min-height:112px}}
+
+/* two doors, then one area for camps and one for teams */
+#hero{grid-template-columns:minmax(0,620px) minmax(0,360px);justify-content:center;gap:clamp(36px,7vw,110px);padding-block:clamp(36px,5vw,72px)}.say{padding-block:0;gap:20px}#hero h1{font-size:clamp(38px,4.8vw,62px)}
+.doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:6px}.doors a{display:grid;gap:4px;align-content:start;padding:18px;border:2px solid var(--teal);border-radius:12px;text-decoration:none;line-height:1.3}.doors a:first-child{background:var(--teal);color:var(--navy)}.doors b{font-size:21px;font-weight:800;line-height:1.15}.doors span{font-size:16px}
+#teams [hidden]{display:none}#teams .top{margin-bottom:20px}#demo,#map{margin-top:18px!important}#demo .how{margin-bottom:14px;font-weight:600}
+#tools{margin-inline:max(0px,(100% - 1240px)/2)}
+#order li{height:46px}#order .grip{height:44px}#demo aside{padding:22px;gap:12px}.big b{font-size:60px}#verdict{min-height:0}
+#map{background:linear-gradient(var(--navy),var(--deep));color:#fff;border-radius:18px;padding:20px 20px 18px}#field{height:420px;min-height:0}#count,.tools{top:20px}#count{left:20px}.tools{right:20px}#ball{min-height:48px}
+#features{grid-template-columns:repeat(3,minmax(0,300px))}#contact p+p{margin-top:8px}
+#program .get{margin-top:30px!important}
+@media(max-width:900px){#hero{grid-template-columns:minmax(0,1fr);padding-block:32px 40px;gap:30px}#hero-clip{max-width:420px}}
+@media(max-width:620px){.doors{grid-template-columns:minmax(0,1fr)}.doors a{padding:15px 16px}#map{margin-inline:-6px;padding:16px 12px}#count{left:14px;top:16px}.tools{right:12px;top:16px}#field{height:350px}#order li{height:44px}#tools button{font-size:16px}}
+#sports{width:100%;margin-bottom:10px}#sports button{flex:1;padding:4px 6px;font-size:15px}.skills{margin:12px 0}.skills>*{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:64px;padding:6px 0;border:0;border-top:1px solid var(--line);background:none;text-align:left;font-weight:650}.skills em{font-style:normal;font-size:14px;border-radius:6px;padding:5px 9px;white-space:nowrap}.skills div button{min-height:48px;border:0;background:none;padding:0;font-weight:650}.skills input{width:100%;min-height:48px;border:2px solid var(--navy);border-radius:10px;padding:6px 10px;font-size:17px;font-weight:600}.phone>.tally{color:var(--ink);font-size:18px}.tally b{font-size:34px;font-weight:800}
+#program .top{grid-template-rows:1fr 1fr}#program .top h2{align-self:end}#program .top p{align-self:start}@media(max-width:620px){#program .top{grid-template-rows:auto}#program .top h2{align-self:center}}
+.skills em,.skills div button{flex:none}.skills input{flex:1}

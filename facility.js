@@ -32,8 +32,22 @@
     ['Avery', [49, -1], [50, 3], [60, 6], [5.61, .12], [6, 2]], ['Brooks', [60, 1], [55, 0], [70, 6], [5.2, .2], [10, 4]], ['Carter', [52, 3], [44, 2], [49, -2], [5.88, 0], [7, 1]],
     ['Dani', [63, 2], [58, 2], [74, 4], [5.05, .18], [8, 2]], ['Eli', [57, 2], [52, 1], [66, 6], [5.4, -.06], [9, 3]], ['Harper', [49, 0], [45, 3], [56, 5], [5.7, .15], [10, 5]],
   ];
-  const group = () => { $('group').innerHTML = `<h3>Week 8</h3><p>Pick up to three tests.</p><div class="chips">${ALL.map((n, i) => `<button data-test="${i}" aria-pressed="${picked.includes(i)}">${n}</button>`).join('')}</div><table><thead><tr><th>Athlete</th>${picked.map(i => `<th>${ALL[i]}<small>${UNIT[i]}</small></th>`).join('')}</tr></thead><tbody>${TEAM.map(([n, ...v]) => `<tr><td>${n}</td>${picked.map(i => { const [x, d] = v[i], up = i === 3 ? x.toFixed(2) : x, by = Math.abs(d); return `<td><b>${up}</b><i class="${d > 0 ? 'up' : d < 0 ? 'down' : 'same'}">${d > 0 ? (i === 3 ? 'Faster' : 'Up') : d < 0 ? (i === 3 ? 'Slower' : 'Down') : 'Same'}${by ? ' ' + (i === 3 ? by.toFixed(2) : by) : ''}</i></td>`; }).join('')}</tr>`).join('')}</tbody></table>`; };
+  // The first screen switches from baseball to a surf camp's skills, or to skills the visitor types in.
+  let sport = 'ball'; const SKILLS = [['Ocean Safety', true], ['Pop-Up', true], ['Ride White Water', true], ['Go Down the Line', false]], OWN = [['', true], ['', true], ['', false]];
+  const mark = on => `<em class="${on ? 'up' : 'same'}">${on ? 'Got it' : 'Working on it'}</em>`;
+  const PICK = () => `<div class="pick" id="sports" role="group" aria-label="Sport">${[['ball', 'Baseball'], ['surf', 'Surf camp'], ['own', 'Yours']].map(([k, n]) => `<button data-sport="${k}" aria-pressed="${k === sport}">${n}</button>`).join('')}</div>`;
+  const camp = () => {
+    $('group').innerHTML = PICK() + (sport === 'surf'
+      ? `<h3>Avery, last day of camp</h3><p>Tap a skill to check it off.</p><div class="skills">${SKILLS.map(([n, on], i) => `<button data-skill="${i}" aria-pressed="${on}"><span>${n}</span>${mark(on)}</button>`).join('')}</div><p class="tally"><b>${SKILLS.filter(x => x[1]).length} of 4</b> skills learned</p>`
+      : `<h3>What do you teach?</h3><p>Type in your own skills. Any sport, any camp.</p><div class="skills">${OWN.map(([, on], i) => `<div><input id="own-${i}" maxlength="22" aria-label="Skill ${i + 1}" placeholder="Skill ${i + 1}"><button data-skill="${i}" aria-pressed="${on}" aria-label="Skill ${i + 1}: ${on ? 'got it' : 'working on it'}">${mark(on)}</button></div>`).join('')}</div><a class="btn" id="set-up" href="#contact">Ask us to set it up</a>`);
+    if (sport === 'own') OWN.forEach((x, i) => { const box = $(`own-${i}`); box.value = x[0]; box.oninput = () => { x[0] = box.value; }; });
+  };
+  const group = () => { if (sport !== 'ball') return camp(); $('group').innerHTML = `${PICK()}<h3>Week 8</h3><p>Pick up to three tests.</p><div class="chips">${ALL.map((n, i) => `<button data-test="${i}" aria-pressed="${picked.includes(i)}">${n}</button>`).join('')}</div><table><thead><tr><th>Athlete</th>${picked.map(i => `<th>${ALL[i]}<small>${UNIT[i]}</small></th>`).join('')}</tr></thead><tbody>${TEAM.map(([n, ...v]) => `<tr><td>${n}</td>${picked.map(i => { const [x, d] = v[i], up = i === 3 ? x.toFixed(2) : x, by = Math.abs(d); return `<td><b>${up}</b><i class="${d > 0 ? 'up' : d < 0 ? 'down' : 'same'}">${d > 0 ? (i === 3 ? 'Faster' : 'Up') : d < 0 ? (i === 3 ? 'Slower' : 'Down') : 'Same'}${by ? ' ' + (i === 3 ? by.toFixed(2) : by) : ''}</i></td>`; }).join('')}</tr>`).join('')}</tbody></table>`; };
   $('group').onclick = e => {
+    const s = e.target.closest('[data-sport]'), k = e.target.closest('[data-skill]');
+    if (s) { sport = s.dataset.sport; group(); $('group').querySelector(`[data-sport=${sport}]`).focus({ preventScroll: true }); return; }
+    if (k) { const x = (sport === 'surf' ? SKILLS : OWN)[k.dataset.skill]; x[1] = !x[1]; group(); $('group').querySelector(`[data-skill="${k.dataset.skill}"]`).focus({ preventScroll: true }); return; }
+    if (e.target.closest('#set-up')) { const q = $('message'), list = OWN.map(x => x[0].trim()).filter(Boolean); if (!q.value.trim()) q.value = list.length ? `I'd like to see this set up for what we teach: ${list.join(', ')}.` : "I'd like to see this set up for our camp."; return; }
     const b = e.target.closest('[data-test]'); if (!b) return; const i = +b.dataset.test;
     if (picked.includes(i)) { if (picked.length > 1) picked = picked.filter(x => x !== i); } else picked = [...picked.slice(-2), i];
     group(); $('group').querySelector(`[data-test="${i}"]`).focus({ preventScroll: true });
@@ -53,7 +67,7 @@
   $('back').innerHTML = `<h3>Remember this one?</h3>${clip('grounder', 'A real practice video: Matthew Nieves charges a ground ball and throws on the run, with the throw traced')}<h4>Good camps to do next</h4><ul><li>Winter hitting<span>Jan</span></li><li>Glove work clinic<span>Feb</span></li><li>Spring break camp<span>Mar</span></li></ul>`; watchClips($('back'));
 
   // ---------- the tour ----------
-  const STEPS = [['group', 'You pick what gets measured', "See who's improving and who needs help."], ['coach', 'Coaches tap it in', 'No messy handwriting to type up later.'], ['family', 'Every family gets a private page', 'Their video, their numbers and what to do at home.'], ['share', 'They share it with your logo', 'Parents choose what gets shared. Friends ask where they train.'], ['mail', 'You send notes, we make the email', 'You approve it before it goes out.'], ['back', 'Bring them back next season', 'A clip from last camp, and what to sign up for next.']];
+  const STEPS = [['group', 'You pick what gets measured', 'Baseball, surf or any sport you teach.'], ['coach', 'Coaches tap it in', 'No messy handwriting to type up later.'], ['family', 'Every family gets a private page', 'Their video, their numbers and what to do at home.'], ['share', 'They share it with your logo', 'Parents choose what gets shared. Friends ask where they train.'], ['mail', 'You send notes, we make the email', 'You approve it before it goes out.'], ['back', 'Bring them back next season', 'A clip from last camp, and what to sign up for next.']];
   let at = 0;
   $('steps').innerHTML = STEPS.map(([k, t, d]) => `<li><button data-s="${k}"><b>${t}</b><span>${d}</span></button></li>`).join('');
   const go = s => {

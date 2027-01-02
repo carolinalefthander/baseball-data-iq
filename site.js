@@ -12,7 +12,7 @@
   $('nav').onclick = e => { if (e.target.closest('a')) setMenu(false); };
   addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
 
-  // ---------- news: edit news.json, newest first. The first one also shows in the bar at the top. ----------
+  // ---------- news: edit news.json, newest first. ----------
   const make = (tag, text, cls) => { const el = document.createElement(tag); el.textContent = text; if (cls) el.className = cls; return el; };
   // Give an item a "video" (the name of an mp4 and jpg in assets, plus "sound": true if it has any) or "pictures", and it becomes a card. Without them it's a line in the list.
   fetch('news.json').then(r => r.json()).then(list => {
@@ -29,8 +29,11 @@
         side.append(title, when); body.append(a); row.append(side, body); $('stories').append(row);
       }
     });
-    $('news-bar').lastElementChild.textContent = list[0].title; $('news-bar').href = list[0].link; $('news-bar').hidden = false;
   }).catch(() => { $('news').hidden = true; });
+
+  $('hero-clip').innerHTML = clip('swing', "A real swing review: Bryan Nieves in the cage, with Jamie Hemingway's feedback"); watchClips($('hero-clip'));
+  // ---------- players and teams: one tool at a time ----------
+  $('tools').onclick = e => { const b = e.target.closest('button'); if (!b) return; for (const x of $('tools').children) { x.setAttribute('aria-pressed', x === b); $(x.dataset.show).hidden = x !== b; } };
 
   $('band-clip').innerHTML = clip('double', 'A real highlight reel: Matthew Nieves hits a double, with the ball traced'); watchClips($('band-clip'));
 
