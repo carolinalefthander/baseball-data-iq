@@ -135,3 +135,4 @@ section{padding-block:clamp(48px,6vw,88px)}#hero{padding-block:0}.pane{min-heigh
 @media(max-width:620px){.missed{flex-wrap:wrap}}
 #three .next dt,#three .next dd{color:var(--navy)}.next ol{counter-reset:n}.next li{counter-increment:n;display:flex;gap:14px;align-items:center;padding:12px 0;border-top:2px solid var(--navy);font-weight:650;font-size:18px}.next li::before{content:counter(n);font-size:26px;font-weight:800}.lane{grid-template-columns:52px minmax(0,1fr) 58px}
 @media(max-width:1000px){#answers{margin-inline:0}}@media(max-width:620px){#program .top p{grid-column:1/-1}#program .top img{grid-row:1}}
+footer .parent{display:block;font-size:19px;font-weight:650;line-height:1.35}footer .parent a{margin:0;padding:0}
