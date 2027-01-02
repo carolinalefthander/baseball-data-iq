@@ -96,4 +96,12 @@
   // The button under a report starts the question for them, unless they've already typed one.
   $('get').onclick = () => { const q = $('message'); if (!q.value.trim() || q.value === filled) q.value = filled = REPORTS[which].ask; };
   show();
+
+  // ---------- last summer's program: raw numbers, then compared, then a plan. All made up; Riley is the training sample above. ----------
+  const SHEET = [[3, 5.61, 62, 3.81, 1.66], [7, 5.29, 69, 3.58, 1.70], [12, 5.12, 71, 3.52, 1.78], [15, 5.44, 66, 3.70, 1.59], [18, 4.97, 76, 3.38, 1.52], [21, 5.72, 60, 3.88, 1.84], [24, 5.38, 67, 3.66, 1.73], [27, 5.20, 70, 3.49, 1.48]];
+  $('turn').innerHTML = `<div><h3>The numbers</h3><table><thead><tr><th>No.</th><th>Shuttle</th><th>Jump</th><th>To first</th><th>Turn</th></tr></thead><tbody>${SHEET.map(r => `<tr${r[0] === 12 ? ' class="me"' : ''}>${r.map((v, i) => `<td>${i === 0 || i === 2 ? v : v.toFixed(2)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`
+    + `<div><h3>Against their age group</h3><p class="key">No. 12. Line: middle of the group.</p>${[['Shuttle run', '5.12 s', 78, 1], ['Broad jump', '71 in', 67, 1], ['Home to first', '3.52 s', 70, 1], ['Double play turn', '1.78 s', 18, 0]].map(([n, v, w, up]) => `<div class="mini${up ? '' : ' low'}"><span>${n}</span><b>${v}</b><div class="track" style="--w:${w}%;--m:40%"><i></i><u></u></div></div>`).join('')}</div>`
+    + '<div class="plan"><h3>The plan</h3><p>Work on first</p><b>Double play turn</b><p>Short-hop wall drills. Set the feet early and skip the false step.</p><dl><div><dt>Now</dt><dd>1.78 s</dd></div><div><dt>Target</dt><dd>1.70 s</dd></div></dl></div>';
+  $('stages').onclick = e => { const b = e.target.closest('button'); if (!b) return; $('turn').dataset.on = b.dataset.n; for (const x of $('stages').children) x.setAttribute('aria-pressed', x === b); };
+  $('see-training').onclick = () => { which = 'training'; tab = 'Before and after'; show(); };
 }
