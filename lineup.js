@@ -59,10 +59,10 @@
   };
   const draw = () => {
     const was = new Map([...ol.querySelectorAll('li[data-id]')].map(l => [l.dataset.id, l.getBoundingClientRect().top]));
-    ol.innerHTML = '<li class="head"><span>Hitter</span><span>Offensive index</span></li>';
+    ol.innerHTML = '<li class="head"><span>Hitter</span><span>Offensive Impact Index (OII)</span></li>';
     order.forEach((p, i) => {
       const li = document.createElement('li'); li.dataset.id = p.id;
-      li.innerHTML = `<span class="n">${i + 1}</span><span class="nm">${p.n}<small><i>${fmt(p.o)} OBP</i><i>${fmt(p.s)} SLG</i><i>${p.sb} SB</i></small></span><b class="ix" style="--x:${Math.max(0, Math.min(100, (p.x - 45) * 2))}%">${p.x}</b><button class="grip" aria-label="Move ${p.n}, batting ${i + 1}. Use the up and down arrow keys."></button>`;
+      li.innerHTML = `<span class="n">${i + 1}</span><span class="nm">${p.n}<small><i>${fmt(p.o)} OBP</i><i>${fmt(p.s)} SLG</i><i>${p.sb} SB</i></small></span><b class="ix" style="--x:${Math.max(0, Math.min(100, (p.x - 15) * 2))}%">${p.x}</b><button class="grip" aria-label="Move ${p.n}, batting ${i + 1}. Use the up and down arrow keys."></button>`;
       ol.append(li);
       const from = was.get(String(p.id)), to = li.getBoundingClientRect().top;
       if (from !== undefined && from !== to && !matchMedia('(prefers-reduced-motion: reduce)').matches) li.animate([{ transform: `translateY(${from - to}px)` }, { transform: 'none' }], { duration: 380, easing: 'cubic-bezier(.3,.9,.3,1)' });
