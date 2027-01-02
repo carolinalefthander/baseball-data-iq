@@ -14,7 +14,7 @@ const SAMPLE = (() => {
     ['Vance', 2, 'RF, P', 66, 19, 2, 0, 0, 16, 11, 12, 10, 10, 8, 1, 12, 54.3, 23, 1],
     ['Keller', 26, 'OF, P', 64, 15, 4, 0, 0, 6, 14, 5, 8, 6, 7, 2, 11, 50.9, 19, 2],
   ];
-  const INDEX = { Ramsey: 32, Okafor: 43, Ellis: 60, Dunleavy: 22, Sato: 54, Brandt: 38, Pruitt: 23, Vance: 37, Keller: 18 }; // sample Offensive Impact Index, 0 to 100
+  const INDEX = { Ramsey: 49, Okafor: 58, Ellis: 70, Dunleavy: 41, Sato: 65, Brandt: 54, Pruitt: 42, Vance: 53, Keller: 39 }; // sample Offensive Impact Index, 0 to 100
   const players = LIST.map(([name, no, role, ab, h, d, t, hr, bb, so, sb, ip, k, w, hb, ha, strikes, tc, err]) => {
     const avg = h / ab, obp = (h + bb) / (ab + bb), slg = (h + d + 2 * t + 3 * hr) / ab;
     return { name, index: INDEX[name], no, role, ab, h, d, t, hr, bb, so, sb, ip, k, w, hb, strikes, tc, err, avg, obp, slg, ops: obp + slg, krate: so / (ab + bb) * 100, whip: (w + ha) / ip, free: (w + hb) / ip * 6, fld: 1 - err / tc };
