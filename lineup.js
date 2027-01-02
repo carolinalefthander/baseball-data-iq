@@ -1,11 +1,7 @@
 // The lineup builder. Works out the average runs a batting order scores in a 6-inning game (a Markov chain over outs and bases).
 {
-  const GAMES = 39, KEY = 'bdiq-lineup', $ = id => document.getElementById(id);
-  const TEAM = [ // name, average, on-base, slugging, in the order the coach had them
-    ['Parker', .414, .573, .957], ['Cooper', .481, .617, .633], ['Brooks', .597, .677, .861], ['Walker', .440, .517, .520], ['Reed', .524, .610, .683],
-    ['Miller', .394, .533, .592], ['Davis', .422, .527, .556], ['Foster', .344, .474, .410], ['Hayes', .291, .480, .309],
-  ];
-  const fresh = () => TEAM.map(([n, a, o, s], i) => ({ id: i, n, a, o, s }));
+  const GAMES = SAMPLE.GAMES, KEY = 'bdiq-lineup', $ = id => document.getElementById(id);
+  const fresh = () => SAMPLE.players.map((p, i) => ({ id: i, n: p.name, a: p.avg, o: p.obp, s: p.slg }));
   let order = fresh(), own = false;
   try { const old = JSON.parse(localStorage.getItem(KEY)); if (old?.length === 9 && old.every(p => typeof p.n === 'string' && [p.a, p.o, p.s].every(Number.isFinite))) { order = old; own = true; } } catch {}
 
