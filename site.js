@@ -15,7 +15,9 @@
   // ---------- news: edit news.json, newest first. ----------
   const make = (tag, text, cls) => { const el = document.createElement(tag); el.textContent = text; if (cls) el.className = cls; return el; };
   // Give an item a "video" (the name of an mp4 and jpg in assets, plus "sound": true if it has any) or "pictures", and it becomes a card. Without them it's a line in the list.
-  fetch('news.json').then(r => r.json()).then(list => {
+  // The News section and its menu link stay hidden while this is false.
+  const SHOW_NEWS = false;
+  if (SHOW_NEWS) fetch('news.json').then(r => r.json()).then(list => {
     list.forEach(n => {
       const [y, m, d] = n.date.split('-'), when = make('p', `${new Date(y, m - 1, d).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}, ${n.from}`, 'when');
       const a = make('a', n.button), title = make('h3', n.title); a.href = n.link;
@@ -29,9 +31,10 @@
         side.append(title, when); body.append(a); row.append(side, body); $('stories').append(row);
       }
     });
-  }).catch(() => { $('news').hidden = true; });
+    $('news').hidden = $('nav').querySelector('[href="#news"]').hidden = false;
+  }).catch(() => {});
 
-  $('hero-clip').innerHTML = clip('swing', "A real swing review: Bryan Nieves in the cage, with Jamie Hemingway's feedback"); watchClips($('hero-clip'));
+  $('hero-clip').innerHTML = clip('field', 'A real swing review: Bryan Nieves in batting practice, with the ball traced'); watchClips($('hero-clip'));
   // ---------- players and teams: one tool at a time ----------
   $('tools').onclick = e => { const b = e.target.closest('button'); if (!b) return; for (const x of $('tools').children) { x.setAttribute('aria-pressed', x === b); $(x.dataset.show).hidden = x !== b; } };
 

@@ -17,9 +17,9 @@
 <header>
   <a href="#hero" aria-label="Baseball Data IQ home"><img src="assets/logo.png" alt="Baseball Data IQ" width="113" height="42"></a>
   <nav id="nav">
-    <a href="#facilities">Facilities and camps</a><a href="#teams">Players and teams</a><a href="#news">News</a><a href="https://baseballreeliq.com">Baseball Reel IQ</a>
+    <a href="#facilities">Facilities and camps</a><a href="#teams">Players and teams</a><a href="#news" hidden>News</a><a href="https://baseballreeliq.com">Baseball Reel IQ</a>
   </nav>
-  <a class="btn" href="#contact">Ask a question</a>
+  <a class="btn" data-demo href="#contact">Get a demo</a>
   <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
 </header>
 
@@ -27,7 +27,7 @@
 <section id="hero">
   <div class="say">
     <h1>Know what they worked on. Know what's next.</h1>
-    <p>You send your kid to a lesson or a camp and have no idea what they did. That's where we come in.</p>
+    <p>Parents want to know what their kid did at camp. We help you show them.</p>
     <div class="doors">
       <a href="#facilities"><b>Facilities and camps</b><span>Any sport. Testing, family pages and emails</span></a>
       <a href="#teams"><b>Players and teams</b><span>Batting orders and spray charts</span></a>
@@ -39,16 +39,22 @@
 <section id="facilities">
   <div class="top"><h2>A new way to run lessons, camps and programs</h2><p>Any sport, any camp. You run the program. We run the technology.</p></div>
   <div id="tour">
-    <ol id="steps"></ol>
+    <div class="side"><ol id="steps"></ol>
+  <div class="less"><h3>Less busywork</h3><dl><div><dt>Your sign-ups</dt><dd>Rosters and trip details</dd></div><div><dt>Your rough notes</dt><dd>Finished emails</dd></div><div><dt>Your clips</dt><dd>Reels and family pages</dd></div></dl></div>
+    </div>
     <div id="screen">
       <div id="say-step" aria-live="polite"></div>
       <div id="stage"><div class="phone" id="group"></div><div class="phone" id="coach"></div><div class="phone" id="family"></div><div id="share"></div><div class="phone" id="mail"></div><div class="phone" id="back"></div></div>
-      <div class="move"><button id="prev">Back</button><span id="where"></span><button id="next">Next</button></div>
+      <div class="move"><button id="prev">Back</button><span id="where"></span><button id="next">Next</button><a class="btn" id="tour-demo" data-demo href="#contact" hidden>Get a demo</a></div>
     </div>
   </div>
-  <div class="less"><h3>Less busywork</h3><dl><div><dt>Your sign-ups</dt><dd>Rosters and trip details</dd></div><div><dt>Your rough notes</dt><dd>Finished emails</dd></div><div><dt>Your clips</dt><dd>Reels and family pages</dd></div></dl></div>
-  <p class="get"><a class="btn" id="get-facility" href="#contact">Get a demo for your facility</a></p>
   <p class="fine">We set it up your way. Sample screens: real videos, made-up numbers.</p>
+</section>
+
+<section id="start">
+  <div class="top"><h2>How it works</h2></div>
+  <ol><li><b>We talk</b>Tell us how your program runs now.</li><li><b>We set it up your way</b>Your tests, your skills, your logo.</li><li><b>Your coaches start tapping</b>Families see it on their phones.</li></ol>
+  <p class="get"><a class="btn" data-demo href="#contact">Get a demo</a></p>
 </section>
 
 <section id="teams">
@@ -86,7 +92,8 @@
   <a class="btn" href="https://baseballreeliq.com">Visit Baseball Reel IQ</a></div>
 </section>
 
-<section id="news">
+<!-- News is off for now. To bring it back: set SHOW_NEWS to true in site.js. -->
+<section id="news" hidden>
   <div class="top"><h2>News</h2></div>
   <div id="features"></div>
   <div class="rows" id="stories"></div>
@@ -94,9 +101,9 @@
 
 <section id="contact">
   <div class="two">
-    <div><h2>Have a question? Ask us.</h2><p>Custom work is what we do. We'll do our best to answer it.</p><p><a href="mailto:info@carolinalefthander.com">info@carolinalefthander.com</a></p></div>
+    <div><h2>Get a demo or ask a question</h2><p>Custom work is what we do. If you have a question, we'll do our best to answer it.</p><p><a href="mailto:info@carolinalefthander.com">info@carolinalefthander.com</a></p></div>
     <form id="contact-form">
-      <label class="all">Your question<textarea id="message" name="message" rows="3" required></textarea></label>
+      <label class="all">Your message<textarea id="message" name="message" rows="3" required></textarea></label>
       <label>Name<input id="first" name="first_name" autocomplete="name" required></label>
       <label>Email<input id="email" name="email" type="email" autocomplete="email" required></label>
       <button class="btn">Send</button><p id="contact-status" role="status"></p>

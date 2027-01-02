@@ -67,19 +67,19 @@
   $('back').innerHTML = `<h3>Remember this one?</h3>${clip('grounder', 'A real practice video: Matthew Nieves charges a ground ball and throws on the run, with the throw traced')}<h4>Good camps to do next</h4><ul><li>Winter hitting<span>Jan</span></li><li>Glove work clinic<span>Feb</span></li><li>Spring break camp<span>Mar</span></li></ul>`; watchClips($('back'));
 
   // ---------- the tour ----------
-  const STEPS = [['group', 'You pick what gets measured', 'Baseball, surf or any sport you teach.'], ['coach', 'Coaches tap it in', 'No messy handwriting to type up later.'], ['family', 'Every family gets a private page', 'Their video, their numbers and what to do at home.'], ['share', 'They share it with your logo', 'Parents choose what gets shared. Friends ask where they train.'], ['mail', 'You send notes, we make the email', 'You approve it before it goes out.'], ['back', 'Bring them back next season', 'A clip from last camp, and what to sign up for next.']];
+  const STEPS = [['family', 'Every family gets a private page', 'Their video, their numbers and what to do at home.'], ['share', 'They share it with your logo', 'Parents choose what gets shared. Friends ask where they train.'], ['group', 'You pick what gets measured', 'Baseball, surf or any sport you teach.'], ['coach', 'Coaches tap it in', 'No messy handwriting to type up later.'], ['mail', 'You send notes, we make the email', 'You approve it before it goes out.'], ['back', 'Bring them back next season', 'A clip from last camp, and what to sign up for next.']];
   let at = 0;
   $('steps').innerHTML = STEPS.map(([k, t, d]) => `<li><button data-s="${k}"><b>${t}</b><span>${d}</span></button></li>`).join('');
   const go = s => {
     at = STEPS.findIndex(x => x[0] === s); $('stage').dataset.on = s;
     for (const p of $('stage').children) p.hidden = p.id !== s;
     for (const b of $('steps').querySelectorAll('button')) b.setAttribute('aria-current', b.dataset.s === s ? 'step' : 'false');
-    $('say-step').innerHTML = `<h3>${STEPS[at][1]}</h3><p>${STEPS[at][2]}</p>`; $('where').textContent = `${at + 1} of ${STEPS.length}`; $('prev').disabled = at === 0; $('next').textContent = at === STEPS.length - 1 ? 'Start over' : 'Next';
+    $('say-step').innerHTML = `<h3>${STEPS[at][1]}</h3><p>${STEPS[at][2]}</p>`; $('where').textContent = `${at + 1} of ${STEPS.length}`; $('prev').disabled = at === 0; $('next').hidden = at === STEPS.length - 1; $('tour-demo').hidden = !$('next').hidden;
   };
   $('steps').onclick = e => { const s = e.target.closest('button')?.dataset.s; if (s) go(s); };
   const move = by => { go(STEPS[(at + by + STEPS.length) % STEPS.length][0]); if ($('say-step').getBoundingClientRect().top < 70) $('say-step').scrollIntoView({ block: 'start' }); };
   $('prev').onclick = () => move(-1); $('next').onclick = () => move(1);
-  $('get-facility').onclick = () => { const q = $('message'); if (!q.value.trim()) q.value = "I'd like to see this set up for our facility."; };
+  for (const a of document.querySelectorAll('[data-demo]')) a.addEventListener('click', () => { const q = $('message'); if (!q.value.trim()) q.value = "I'd like to see a demo."; });
   $('coach').onclick = e => {
     const b = e.target.closest('button'); if (!b) return;
     if (b.id === 'save') { Object.assign(saved, now); note = $('note').value.trim() || JAMIE; $('note').value = note; family(); share(); go('family'); return; }
@@ -88,5 +88,5 @@
   };
   $('family').onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.id === 'to-share') { share(); go('share'); return; } if (!b.dataset.pick) return; pick = b.dataset.pick; tests(); share(); $('family').querySelector(`[data-pick=${pick}]`).focus({ preventScroll: true }); };
   $('share').onchange = e => { const k = e.target.dataset.show; shown[k] = e.target.checked; if (!Object.values(shown).some(Boolean)) shown[k] = true; share(); $(`show-${k}`).focus({ preventScroll: true }); };
-  group(); coach(); family(); share(); mail(); go('group');
+  group(); coach(); family(); share(); mail(); go('family');
 }

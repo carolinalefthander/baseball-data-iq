@@ -2,14 +2,14 @@
 // The same file is on baseballreeliq.com, carolinalefthander.com and baseballdataiq.com. Change all three together,
 // and keep the names here matched to SITES in the spreadsheet's script. The Diamond Athletics pages have their own.
 // The live Lumina page counts in the WB Surf Camp tab: opening it shows as "See Today's Forecast", its morning video as "Video forecast".
-// Open any page once with ?me=mark on a device to label that device's visits to that site as Mark's.
+// Open any page once with ?me=test on a device to label that device's visits to that site as ours.
 (()=>{const API='https://script.google.com/macros/s/AKfycbwkmowhQvsHnJLPvvk_MX4_tPj5oowBasqgWM0CfDszmyCjJ1buLVQLHwO4l5N_jvou/exec';
 const host=location.hostname.replace(/^www\./,''),lumina=/^\/lumina/.test(location.pathname),wb=lumina?['','forecast']:location.pathname.match(/^\/wb-surf-camp\/([a-z-]+)/);
 const site=host=='baseballreeliq.com'?(wb?'wb':'reel'):{'carolinalefthander.com':'cl','baseballdataiq.com':'data'}[host];
 const u=navigator.userAgent;if(!site||navigator.webdriver||/bot|crawl|spider|externalhit|preview|lighthouse/i.test(u))return;
 const get=(s,k)=>{try{return s().getItem(k)}catch{}},set=(s,k,v)=>{try{s().setItem(k,v)}catch{}},L=()=>localStorage,T=()=>sessionStorage;
 const id=()=>[...crypto.getRandomValues(new Uint8Array(8))].map(b=>b.toString(16).padStart(2,'0')).join('');
-const q=new URLSearchParams(location.search),me={mark:'Mark',test:'Test'}[(q.get('me')||'').toLowerCase()];
+const q=new URLSearchParams(location.search),me={test:'Test'}[(q.get('me')||'').toLowerCase()];
 if(me){set(L,'da-who',me);q.delete('me');history.replaceState(null,'',location.pathname+(q+''&&'?'+q)+location.hash)}
 let device=get(L,'da-device');if(!device)set(L,'da-device',device=id());
 const kind=/iPhone|iPod/.test(u)?'iPhone':/iPad/.test(u)||/Macintosh/.test(u)&&navigator.maxTouchPoints>1?'iPad':/Android/.test(u)?/Mobile/.test(u)?'Android phone':'Android tablet':'Computer';
