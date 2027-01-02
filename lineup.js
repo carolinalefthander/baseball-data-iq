@@ -87,6 +87,9 @@
     li.addEventListener('pointermove', drag); li.addEventListener('pointerup', end); li.addEventListener('pointercancel', end);
   });
   $('style').onclick = e => { const b = e.target.closest('button'); if (!b) return; order = [...ORDERS[b.dataset.style]]; draw(); };
-  $('get-order').onclick = () => { const q = $('message'); if (!q.value.trim()) q.value = "I'd like a plan for my team."; };
+  // custom work: a sample question fills in the form, and a visitor's own words are never replaced
+  let filled = ''; const ask = text => { const q = $('message'); if (!q.value.trim() || q.value === filled) q.value = filled = text; };
+  $('asks').onclick = e => { const a = e.target.closest('a'); if (a) ask(a.textContent); };
+  $('get-order').onclick = () => ask("I'd like a plan for my team.");
   draw();
 }

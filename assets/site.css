@@ -198,3 +198,8 @@ footer .parent{display:block;font-size:19px;font-weight:650;line-height:1.35}foo
 #grid .p{background:var(--navy);color:#fff}#grid .c{background:#ffb35c}#grid .if{background:#7df3e7}#grid .of{background:#cfe0ff}#grid .sit{color:var(--soft);font-weight:500;background:#f1f3f8}
 @media(max-width:900px){#games{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:620px){#tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}#games button{grid-template-columns:70px minmax(0,1fr)}.staff>span{padding:8px}}
+
+/* custom work */
+#custom{margin-top:30px!important;padding:clamp(22px,3vw,36px);border-radius:18px;background:var(--teal);display:grid;gap:18px;justify-items:start}#custom h3{font-size:clamp(27px,3vw,38px);font-weight:800;font-stretch:115%;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+#asks{display:flex;flex-wrap:wrap;gap:10px}#asks a{display:flex;align-items:center;min-height:48px;padding:6px 16px;border:2px solid var(--navy);border-radius:10px;font-weight:650;text-decoration:none;line-height:1.2}#custom .btn{background:var(--navy);border-color:var(--navy);color:#fff}
+@media(max-width:620px){#asks{display:grid;width:100%}#custom .btn{width:100%}}
